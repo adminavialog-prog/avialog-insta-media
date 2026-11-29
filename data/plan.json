@@ -254,7 +254,6 @@
   ],
   "reels_grand_public_idees": [
     "Combien coûte vraiment un petit avion (achat, entretien, heure de vol)",
-    "Peut-on passer son brevet de pilote à 15 ans ?",
     "Le métier de mécanicien avion en 20 secondes"
   ],
   "apprentissages": [
@@ -821,6 +820,18 @@
     {
       "date": "2026-11-28",
       "regle": "Appliqué aujourd'hui : story quiz en rappel du carrousel magnétos du 26/11, qui prolonge lui-même le Reel moteur (meilleur view rate 3 s, 42,1 %) ; question de sécurité concrète (aucune chute = fil de masse possiblement coupé), sans chiffre."
+    },
+    {
+      "date": "2026-11-29",
+      "regle": "Mesuré au 29/11 : aucune nouvelle donnée depuis le 27/11 (16 posts du feed et 2 Reels sur 30 jours ; posts des 23 au 28/11 toujours pas remontés) ; 32 abonnés, 0 gagné, 0 perdu. Pas de nouvelle tendance."
+    },
+    {
+      "date": "2026-11-29",
+      "regle": "Rétention des Reels : le Reel moteur (15/11), en mouvement dès l'image 0, tient 42,1 % de view rate 3 s contre 27,0 % (blancs, 01/11) et 25,7 % (mécano, 24/10). Portée comparable (118 à 138) : le mouvement immédiat améliore la rétention, pas encore la portée."
+    },
+    {
+      "date": "2026-11-29",
+      "regle": "Appliqué aujourd'hui : Reel grand public « pilote à 15 ans » avec avion animé et chiffre « 15 ANS » dès l'image 0, plans de 3 s, réponse chiffrée et sourcée EASA (16/17 ans avion, 14/16 ans planeur) ; sujet choisi pour toucher hors base (jeunes, parents), pas seulement les pilotes."
     }
   ],
   "reels_grand_public_faits": [
@@ -833,6 +844,11 @@
       "date": "2026-11-15",
       "idee": "Ce qu'il y a dans le moteur d'un avion de tourisme",
       "media": "media/2026-11-15-reel-moteur.mp4"
+    },
+    {
+      "date": "2026-11-29",
+      "idee": "Peut-on passer son brevet de pilote à 15 ans ?",
+      "media": "media/2026-11-29-reel-pilote-15-ans.mp4"
     }
   ]
 }
