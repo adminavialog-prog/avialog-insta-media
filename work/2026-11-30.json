@@ -1,0 +1,49 @@
+{
+"slides": [
+{
+"eyebrow": "SAVOIR DU MÉCANO",
+"title": "Pitot bouché : ton anémo peut tomber à *zéro*",
+"body": "Deux petits trous sur ton avion font marcher trois instruments. À la prévol, ils méritent plus qu'un coup d'œil."
+},
+{
+"eyebrow": "QUI UTILISE QUOI",
+"title": "Un tube, des *prises*",
+"items": [
+{"k": "Anémomètre", "v": "Le seul qui utilise le pitot et les prises statiques"},
+{"k": "Altimètre", "v": "Pression statique seulement"},
+{"k": "Variomètre", "v": "Pression statique seulement"}
+]
+},
+{
+"eyebrow": "PITOT BOUCHÉ",
+"title": "L'anémo te *ment*",
+"items": [
+{"k": "Entrée bouchée", "v": "Trou de purge libre : l'anémo descend à zéro"},
+{"k": "Tout bouché", "v": "Entrée et purge : l'anémo se comporte comme un altimètre"}
+]
+},
+{
+"eyebrow": "STATIQUE BOUCHÉE",
+"title": "Trois instruments *faux*",
+"body": "Une prise statique bouchée fausse l'anémomètre, l'altimètre et le variomètre en même temps. En secours, la prise statique alternative est en général dans le cockpit : l'altimètre lit alors un peu plus haut, l'anémo un peu plus vite."
+},
+{
+"eyebrow": "À LA PRÉVOL",
+"title": "Housse retirée, *trous* vérifiés",
+"items": [
+{"k": "La housse", "v": "Tu la retires, puis tu regardes vraiment les orifices"},
+{"k": "Ce qui bouche", "v": "Humidité, glace, saleté, insectes"},
+{"k": "Au décollage", "v": "Dès le début du roulage, l'anémo doit s'animer"}
+]
+},
+{
+"eyebrow": "À TOI",
+"title": "Tes prises statiques, tu les regardes *à chaque* prévol ?",
+"choices": [
+"Oui, pitot et statiques",
+"Le pitot seulement",
+"Je retire la housse et c'est tout"
+]
+}
+]
+}

@@ -220,7 +220,7 @@
       "date": "2026-11-30",
       "pilier": "Savoir du mécano",
       "sujet": "Pitot et prises statiques : le contrôle de prévol qui protège tes instruments",
-      "fait": false,
+      "fait": true,
       "note": "ajouté le 22/11 (banque quasi épuisée, sujets restants bloqués)"
     },
     {
@@ -832,6 +832,18 @@
     {
       "date": "2026-11-29",
       "regle": "Appliqué aujourd'hui : Reel grand public « pilote à 15 ans » avec avion animé et chiffre « 15 ANS » dès l'image 0, plans de 3 s, réponse chiffrée et sourcée EASA (16/17 ans avion, 14/16 ans planeur) ; sujet choisi pour toucher hors base (jeunes, parents), pas seulement les pilotes."
+    },
+    {
+      "date": "2026-11-30",
+      "regle": "Mesuré au 30/11 : aucune nouvelle donnée depuis le 27/11 ; les 6 publications du 23 au 29/11 (dont le Reel « pilote à 15 ans ») ne sont toujours pas remontées dans Metricool après 1 à 7 jours. 32 abonnés, 0 gagné, 0 perdu depuis le 23/10. Pas de nouvelle tendance."
+    },
+    {
+      "date": "2026-11-30",
+      "regle": "Bilan sur 30 jours (inchangé) : feed 8 à 19 de portée par post depuis le 02/11, 0 enregistrement, 0 partage, 0 commentaire ; Reels 118 à 138. Le pilier ne départage pas le feed ; le contenu chiffré sourcé (tarifs 18/11 : 18, METAR 10/11 : 19) reste en tête."
+    },
+    {
+      "date": "2026-11-30",
+      "regle": "Appliqué aujourd'hui : savoir de prévol concret (pitot / statiques) avec accroche chiffrée (« zéro ») et effets instrument par instrument vérifiés FAA, dans la lignée des carrousels de prévol (hélice, pneus, purge)."
     }
   ],
   "reels_grand_public_faits": [
