@@ -1,0 +1,42 @@
+{
+ "slides": [
+  {
+   "eyebrow": "À TOI",
+   "title": "Vent de travers : ta *limite* perso, c'est combien ?",
+   "body": "Le chiffre du manuel, tout le monde le connaît. Le tien, moins souvent."
+  },
+  {
+   "eyebrow": "LE MANUEL DE VOL",
+   "title": "Vent de travers démontré : *pas* une limite",
+   "items": [
+    {"k": "Ce que c'est", "v": "Le vent de travers le plus fort rencontré pendant les essais de certification"},
+    {"k": "Ce que ce n'est pas", "v": "Une limitation de l'avion, ni une mesure de ce que toi, tu sais faire"}
+   ]
+  },
+  {
+   "eyebrow": "SELON LA FAA",
+   "stat": "0,2 Vso",
+   "stat_label": "vent de travers à 90° que l'avion doit tenir au sol pour être certifié",
+   "title": "Décrochage à 49 kt : à peine *10 kt*",
+   "body": "Plus, c'est peut-être possible. Mais ça, seul ton vol le dit."
+  },
+  {
+   "eyebrow": "TA LIMITE À TOI",
+   "title": "Ta limite, c'est *ta* performance",
+   "items": [
+    {"k": "Où", "v": "Sur ton avion habituel, à ta masse habituelle, sur ton terrain habituel"},
+    {"k": "Avec qui", "v": "Avec un instructeur, au moins une fois par an, conseille la FAA"},
+    {"k": "Et le jour J", "v": "Fatigue, stress, terrain inconnu : ta limite baisse"}
+   ]
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Ta limite de vent de travers, c'est *laquelle* ?",
+   "choices": [
+    "Le chiffre du manuel",
+    "Une limite perso plus basse",
+    "Je n'en ai pas fixé"
+   ]
+  }
+ ]
+}
