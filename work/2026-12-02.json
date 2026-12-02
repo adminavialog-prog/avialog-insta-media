@@ -1,0 +1,12 @@
+{"slides": [
+{"eyebrow": "COULISSES ATELIER", "title": "Une pièce *neuve* ne suffit pas", "body": "Avant qu'une pièce monte sur ton avion, elle passe par le contrôle de l'atelier. Voilà ce qu'on regarde."},
+{"eyebrow": "À LA RÉCEPTION", "title": "Elle arrive avec ses *papiers*", "items": [
+{"k": "Formulaire 1 EASA", "v": "Le certificat de remise en service de la pièce, ou un équivalent reconnu"},
+{"k": "Marquage", "v": "La pièce est identifiée comme le prévoit la réglementation de production"},
+{"k": "Visserie et matières", "v": "Preuve de conformité à la norme et traçabilité"}]},
+{"eyebrow": "AVANT LA POSE", "title": "On *compare*, puis on pose", "items": [
+{"k": "La pièce", "v": "Référence et numéro de série identiques au certificat"},
+{"k": "Son état", "v": "Aucun dommage au déballage"},
+{"k": "Ton avion", "v": "Pièce admissible sur sa configuration et ses consignes de navigabilité"}]},
+{"eyebrow": "ET APRÈS", "title": "La *trace* reste avec l'avion", "body": "La pièce posée est enregistrée avec l'intervention. Tu savais qu'une pièce d'avion avait ses propres papiers ?", "choices": ["Oui, je connaissais", "Non, je pensais que neuf suffisait", "J'en ai entendu parler sans savoir"]}
+]}
