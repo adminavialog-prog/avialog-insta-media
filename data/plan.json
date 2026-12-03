@@ -170,10 +170,10 @@
       "note": "repoussé : publier uniquement avec un retour réel et autorisé, sinon basculer sur Coulisses ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible)"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "sujet": "Ce que coûte vraiment une heure de vol en aéroclub",
       "fait": false,
-      "note": "reporté du 12/11 au 19/11 : chiffres à sourcer (FFA, tarifs publics de clubs) sinon rester général ; reporté à nouveau le 19/11 : hors pilier Savoir du mécano et chiffres non sourcés ; remplacé par l'hélice (savoir de prévol concret)"
+      "note": "reporté du 12/11 au 19/11 : chiffres à sourcer (FFA, tarifs publics de clubs) sinon rester général ; reporté à nouveau le 19/11 : hors pilier Savoir du mécano et chiffres non sourcés ; remplacé par l'hélice (savoir de prévol concret) ; reporté à nouveau le 03/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le CO / chauffage cabine ; à basculer en Reel grand public (idée « Combien coûte vraiment un petit avion ») seulement avec des chiffres publics sourcés"
     },
     {
       "date": "2026-12-04",
@@ -250,6 +250,12 @@
       "sujet": "Après un atterrissage dur, tu le signales ? Oui ou non",
       "fait": false,
       "note": "ajouté le 22/11 (banque quasi épuisée, sujets restants bloqués) ; lien avec le message de fond : signaler une fois, visible par l'atelier"
+    },
+    {
+      "date": "2026-12-03",
+      "pilier": "Savoir du mécano",
+      "sujet": "Monoxyde de carbone et chauffage cabine : signes, réflexes, détecteur (hors banque)",
+      "fait": true
     }
   ],
   "reels_grand_public_idees": [
@@ -876,6 +882,18 @@
     {
       "date": "2026-12-02",
       "regle": "Appliqué aujourd'hui : Coulisses atelier concret (traçabilité d'une pièce, Formulaire 1 EASA) en 4 slides, faits réglementaires vérifiés (ML.A.501), question fermée en dernière slide ; le Coulisses du 28/10 reste le meilleur Coulisses du feed."
+    },
+    {
+      "date": "2026-12-03",
+      "regle": "Mesuré au 03/12 : carrousels du 01/12 et 02/12 bien PUBLIÉS (Metricool). Feed 8 à 19 de portée par post sur 30 jours, 0 enregistrement, 0 partage, 0 commentaire ; vent de travers 6 de portée, 10 vues à J+1,5 (trop tôt) ; traçabilité du 02/12 pas encore remontée. Reel moteur 118 de portée, 127 vues. 32 abonnés, 0 gagné, 0 perdu. Pas de nouvelle tendance : le contenu chiffré et sourcé reste en tête du feed (tarifs 18/11 et ordre de travail 13/11 : 44 vues ; documents de bord 05/11 : 42)."
+    },
+    {
+      "date": "2026-12-03",
+      "regle": "Appliqué aujourd'hui : savoir de sécurité de saison (CO et chauffage cabine) avec accroche chiffrée sourcée FAA (« 240 fois »), réflexes en vol et détecteur, dans la lignée des contenus chiffrés et concrets ; le sujet daté « coût d'une heure de vol » est de nouveau reporté faute de chiffres sourcés."
+    },
+    {
+      "date": "2026-12-03",
+      "regle": "Quota Metricool : 3 publications en décembre au 03/12 (01, 02, 03/12) sur un plafond estimé à ~20 par mois ; au rythme quotidien, blocage probable vers le 20/12 si rien ne change."
     }
   ],
   "reels_grand_public_faits": [
