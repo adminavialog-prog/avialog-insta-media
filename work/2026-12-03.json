@@ -1,0 +1,58 @@
+{
+"slides": [
+{
+"eyebrow": "SAVOIR DU MÉCANO",
+"title": "Chauffage à fond, tête lourde : pense *CO*",
+"body": "En hiver, le chauffage de ton avion passe souvent par l'échappement. Le monoxyde de carbone, lui, ne se voit pas et ne se sent pas."
+},
+{
+"eyebrow": "D'OÙ IL VIENT",
+"title": "Ton chauffage passe par l'*échappement*",
+"body": "L'air chaud de la cabine est souvent réchauffé autour du silencieux. Une fissure, un joint fatigué, un pare-feu mal étanche : les gaz d'échappement entrent dans la cabine."
+},
+{
+"eyebrow": "POURQUOI C'EST GRAVE",
+"stat": "240 fois",
+"stat_label": "Le CO se fixe sur ton sang environ 240 fois plus que l'oxygène (FAA)",
+"title": "Il prend la place de l'*oxygène*",
+"body": "Incolore, inodore. L'EASA rappelle que le risque augmente en hiver, chauffage en marche."
+},
+{
+"eyebrow": "LES SIGNES",
+"title": "Au début, ça ressemble à de la *fatigue*",
+"items": [
+{"k": "D'abord", "v": "Léger mal de tête, somnolence"},
+{"k": "Ensuite", "v": "Jugement altéré, vision floue, souffle court"},
+{"k": "Plus fort", "v": "Confusion, puis perte de connaissance"}
+]
+},
+{
+"eyebrow": "UN DOUTE EN VOL",
+"title": "Tu *coupes* le chauffage",
+"items": [
+{"k": "Chauffage", "v": "Coupé entièrement"},
+{"k": "Air frais", "v": "Aération au maximum, fenêtres si ton manuel le permet"},
+{"k": "Atterrir", "v": "Dès que possible, en prévenant le contrôle"},
+{"k": "Au sol", "v": "Un médecin, et l'avion chez un mécano avant de revoler"}
+]
+},
+{
+"eyebrow": "DÉTECTER",
+"title": "Une pastille, c'est *mieux* que rien",
+"items": [
+{"k": "Pastille", "v": "Change de couleur, efficace mais pas parfaite selon la FAA"},
+{"k": "Détecteur actif", "v": "Alarme sonore ou visuelle, recommandé par l'EASA"},
+{"k": "À l'atelier", "v": "Le programme minimal Part-ML prévoit un contrôle CO de l'échangeur"}
+]
+},
+{
+"eyebrow": "À TOI",
+"title": "Dans ton avion, qui te *prévient* du CO ?",
+"choices": [
+"Un détecteur électronique",
+"Une pastille qui change de couleur",
+"Rien du tout"
+]
+}
+]
+}
