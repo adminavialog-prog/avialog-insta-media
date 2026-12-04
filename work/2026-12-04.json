@@ -1,0 +1,46 @@
+{
+"slides": [
+{
+"eyebrow": "PRODUIT",
+"title": "Une *consigne* tombe sur ton modèle d'avion. Qui le sait ?",
+"body": "Une consigne de navigabilité, c'est une AD. Et elle concerne tout le monde autour de l'avion."
+},
+{
+"eyebrow": "C'EST QUOI, UNE AD ?",
+"title": "Des actions *obligatoires*",
+"body": "Publiée par l'EASA quand un risque est identifié sur un type d'avion, de moteur ou d'équipement. Elle impose des actions pour rétablir un niveau de sécurité acceptable."
+},
+{
+"eyebrow": "QUI EST RESPONSABLE ?",
+"title": "Le *propriétaire* d'abord",
+"items": [
+{"k": "Propriétaire", "v": "Répond du maintien de navigabilité de son avion (Part-ML)"},
+{"k": "CAMO", "v": "Suit les consignes applicables, si le propriétaire lui confie la gestion"},
+{"k": "Atelier Part-CAO", "v": "Réalise les travaux et signe la remise en service"}
+]
+},
+{
+"eyebrow": "CE QU'ON VOIT À L'ATELIER",
+"title": "L'info arrive *en retard*",
+"items": [
+{"k": "Pilote", "v": "Découvre l'immobilisation en réservant"},
+{"k": "Aéroclub", "v": "Apprend la nouvelle par téléphone"},
+{"k": "Atelier", "v": "Commande les pièces au dernier moment"}
+]
+},
+{
+"eyebrow": "AVEC AVIALOG",
+"title": "Une info, *quatre* regards",
+"body": "Pilote, aéroclub, atelier Part-CAO et CAMO sont reliés en temps réel. Ce qui est enregistré sur l'avion, chacun le voit au même moment."
+},
+{
+"eyebrow": "À TOI",
+"title": "La dernière AD sur ton avion, tu l'as *apprise* comment ?",
+"choices": [
+"Par la CAMO ou l'atelier",
+"Par le club, au dernier moment",
+"Je ne l'ai jamais su"
+]
+}
+]
+}
