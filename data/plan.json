@@ -176,10 +176,10 @@
       "note": "reporté du 12/11 au 19/11 : chiffres à sourcer (FFA, tarifs publics de clubs) sinon rester général ; reporté à nouveau le 19/11 : hors pilier Savoir du mécano et chiffres non sourcés ; remplacé par l'hélice (savoir de prévol concret) ; reporté à nouveau le 03/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le CO / chauffage cabine ; à basculer en Reel grand public (idée « Combien coûte vraiment un petit avion ») seulement avec des chiffres publics sourcés"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "sujet": "Planning aéroclub : réserver un avion sans appel ni tableau blanc",
       "fait": false,
-      "note": "reporté du 06/11 : vérifier sur avialog.fr que la réservation d'avion existe et ce qu'elle fait avant de publier, sinon remplacer ; reporté à nouveau le 20/11 : fonction de réservation toujours non vérifiable (aucune source publique trouvée), remplacé par « Défaut trouvé à la prévol »"
+      "note": "reporté du 06/11 : vérifier sur avialog.fr que la réservation d'avion existe et ce qu'elle fait avant de publier, sinon remplacer ; reporté à nouveau le 20/11 : fonction de réservation toujours non vérifiable (aucune source publique trouvée), remplacé par « Défaut trouvé à la prévol » ; reporté à nouveau le 04/12 au 11/12 (fonction de réservation toujours non vérifiée), remplacé par le carrousel AD"
     },
     {
       "date": "2026-11-23",
@@ -255,6 +255,12 @@
       "date": "2026-12-03",
       "pilier": "Savoir du mécano",
       "sujet": "Monoxyde de carbone et chauffage cabine : signes, réflexes, détecteur (hors banque)",
+      "fait": true
+    },
+    {
+      "date": "2026-12-04",
+      "pilier": "Produit",
+      "sujet": "Consigne de navigabilité (AD) : qui le sait en premier ? (hors banque)",
       "fait": true
     }
   ],
@@ -894,6 +900,22 @@
     {
       "date": "2026-12-03",
       "regle": "Quota Metricool : 3 publications en décembre au 03/12 (01, 02, 03/12) sur un plafond estimé à ~20 par mois ; au rythme quotidien, blocage probable vers le 20/12 si rien ne change."
+    },
+    {
+      "date": "2026-12-04",
+      "regle": "Mesuré au 04/12 : vent de travers (01/12) 12 de portée, 26 vues, 5 interactions ; traçabilité (02/12) 5 de portée, 8 vues, 4 interactions à J+2 ; CO (03/12) pas encore remonté. Feed toujours entre 5 et 19 de portée, 0 enregistrement, 0 partage, 0 commentaire sur 30 jours. Reel moteur (15/11) 118 de portée. 32 abonnés, 0 gagné, 0 perdu. Pas de nouvelle tendance mesurable."
+    },
+    {
+      "date": "2026-12-04",
+      "regle": "Confirmé sur 30 jours : les contenus chiffrés, sourcés et utiles pour la prévol ou la réglementation (METAR 19, tarifs 18, hélice et pneus 16) dépassent les posts produit génériques (11) ; les deux derniers Coulisses/Produit sous 10 de portée. Le Reel reste 6 à 10 fois au-dessus du feed en portée."
+    },
+    {
+      "date": "2026-12-04",
+      "regle": "Appliqué aujourd'hui : Produit adossé à un sujet réglementaire vérifié (consigne de navigabilité, EASA + ML.A.201) plutôt qu'à une fonction non vérifiable (planning de réservation, reporté au 11/12) ; question fermée A/B/C en dernière slide ; pas de CTA."
+    },
+    {
+      "date": "2026-12-04",
+      "regle": "Quota Metricool : 4 publications en décembre au 04/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [
