@@ -262,6 +262,12 @@
       "pilier": "Produit",
       "sujet": "Consigne de navigabilité (AD) : qui le sait en premier ? (hors banque)",
       "fait": true
+    },
+    {
+      "date": "2026-12-05",
+      "pilier": "Conversation",
+      "sujet": "Quiz : vent de travers démontré, limite ou pas ? (hors banque, rappel du carrousel du 01/12)",
+      "fait": true
     }
   ],
   "reels_grand_public_idees": [
@@ -916,6 +922,22 @@
     {
       "date": "2026-12-04",
       "regle": "Quota Metricool : 4 publications en décembre au 04/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-05",
+      "regle": "Mesuré au 05/12 : vent de travers (01/12) 13 de portée, 27 vues, 5 interactions = meilleur post de la semaine 49 ; traçabilité (02/12) 5 de portée ; CO (03/12) 5 de portée, 12 vues à J+2 ; AD (04/12) 2 de portée, 8 vues à J+1 (trop tôt). Toujours 0 enregistrement, 0 partage, 0 commentaire sur 30 jours ; 32 abonnés, 0 gagné, 0 perdu."
+    },
+    {
+      "date": "2026-12-05",
+      "regle": "Confirmé : les sujets de pilotage concrets et sourcés (vent de travers 13, METAR 19) restent devant les posts Produit/Coulisses (AD 2, traçabilité 5) ; le Reel moteur (118 de portée) reste près de 10 fois au-dessus du feed."
+    },
+    {
+      "date": "2026-12-05",
+      "regle": "Appliqué aujourd'hui : story quiz en rappel du meilleur post de la semaine (vent de travers démontré, source FAA « Personal Minimums for Wind » déjà vérifiée le 01/12) ; aucun chiffre dans le visuel."
+    },
+    {
+      "date": "2026-12-05",
+      "regle": "Quota Metricool : 5 publications en décembre au 05/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [
