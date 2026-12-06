@@ -242,7 +242,7 @@
       "pilier": "Savoir du mécano",
       "sujet": "Corrosion : où elle se cache sur un avion léger",
       "fait": false,
-      "note": "ajouté le 22/11 (banque quasi épuisée, sujets restants bloqués) ; sources constructeurs / FAA AC 43-4"
+      "note": "ajouté le 22/11 (banque quasi épuisée, sujets restants bloqués) ; sources constructeurs / FAA AC 43-4 ; annoncé par la story du 06/12 (lundi 10:00)"
     },
     {
       "date": "2026-12-08",
@@ -267,6 +267,11 @@
       "date": "2026-12-05",
       "pilier": "Conversation",
       "sujet": "Quiz : vent de travers démontré, limite ou pas ? (hors banque, rappel du carrousel du 01/12)",
+      "fait": true
+    },
+    {
+      "date": "2026-12-06",
+      "sujet": "Teaser story : demain on part à la chasse à la corrosion (Coulisses, hors banque)",
       "fait": true
     }
   ],
@@ -938,6 +943,22 @@
     {
       "date": "2026-12-05",
       "regle": "Quota Metricool : 5 publications en décembre au 05/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-06",
+      "regle": "Mesuré au 06/12 : semaine 49 feed = vent de travers (01/12) 14 de portée, 28 vues ; CO (03/12) 8 ; AD (04/12) 7 (remonté de 2 à J+1 à 7 à J+2) ; traçabilité (02/12) 6. Portée feed totale 35 sur 4 carrousels. Toujours 0 enregistrement, 0 partage, 0 commentaire sur 30 jours ; 32 abonnés, 0 gagné, 0 perdu."
+    },
+    {
+      "date": "2026-12-06",
+      "regle": "Confirmé sur 30 jours (15 publications mesurées) : sujets de pilotage/prévol concrets 8 à 19 de portée (METAR 19, pneus 16, hélice 16, vent 14) contre 6 à 18 pour Produit/Coulisses (traçabilité 6, AD 7) ; le Reel moteur (118) reste le seul format qui sort de la base des 32 abonnés. Une mesure à J+1 sous-estime : attendre J+2 avant de juger un post."
+    },
+    {
+      "date": "2026-12-06",
+      "regle": "Appliqué aujourd'hui : story Coulisses (semaine ISO 49 impaire) en teaser du carrousel Savoir du mécano de lundi (corrosion), format déjà utilisé les 08/11 et 22/11 ; aucun chiffre ni règle dans le visuel, donc rien à sourcer."
+    },
+    {
+      "date": "2026-12-06",
+      "regle": "Quota Metricool : 6 publications en décembre au 06/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [
