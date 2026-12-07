@@ -1,0 +1,58 @@
+{
+"slides": [
+{
+"eyebrow": "SAVOIR DU MÉCANO",
+"title": "La *corrosion* se cache là où tu ne regardes pas",
+"body": "Sur un avion léger, elle démarre dans les recoins : là où l'eau, la saleté et les gaz d'échappement restent piégés."
+},
+{
+"eyebrow": "À QUOI ELLE RESSEMBLE",
+"title": "Pas toujours de la *rouille*",
+"items": [
+{"k": "Aluminium", "v": "Une poudre blanche à grise, avec de petites piqûres dessous"},
+{"k": "Acier", "v": "De la rouille rouge, sur la visserie et les pièces en acier"},
+{"k": "Sous la peinture", "v": "Cloques, écailles, ou fines traces en forme de vers"}
+]
+},
+{
+"eyebrow": "OÙ REGARDER",
+"title": "Derrière l'*échappement*, et plus bas",
+"items": [
+{"k": "Sillage d'échappement", "v": "Dépôts très corrosifs, piégés dans les jointures, charnières et carénages"},
+{"k": "Batterie", "v": "Fuites d'acide et vapeurs d'électrolyte attaquent le métal autour"},
+{"k": "Logements de roues", "v": "Boue, eau, gravier : la zone la plus exposée de l'avion selon la FAA"}
+]
+},
+{
+"eyebrow": "OÙ REGARDER",
+"title": "Dans les *recoins* qui gardent l'eau",
+"items": [
+{"k": "Charnières piano", "v": "Saleté, humidité et deux métaux différents en contact"},
+{"k": "Logements de volets", "v": "L'eau s'y accumule sans qu'on la voie, volets rentrés"},
+{"k": "Rivets et recouvrements", "v": "Autour des têtes de rivets et des jonctions de tôles"},
+{"k": "Points bas", "v": "Les trous de drainage doivent rester dégagés"}
+]
+},
+{
+"eyebrow": "CE QUI L'ACCÉLÈRE",
+"stat": "78 à 90 %",
+"stat_label": "D'humidité relative : la plage où apparaît la corrosion filiforme (FAA)",
+"title": "Dehors, humide, et cloué au *sol*",
+"body": "Un avion parqué dehors, près de la mer, ou qui vole peu se corrode plus vite. Joints de portes en bon état et cabine sèche aident."
+},
+{
+"eyebrow": "TU EN TROUVES",
+"title": "Tu *montres*, tu ne grattes pas",
+"body": "Poudre, cloque ou trace suspecte à la prévol : tu le signales et tu le fais voir à un mécano avant de voler. C'est à lui de juger."
+},
+{
+"eyebrow": "À TOI",
+"title": "Tes trous de *drainage*, tu les as regardés quand ?",
+"choices": [
+"À ma dernière prévol",
+"Je ne sais pas où ils sont",
+"Jamais pensé à regarder"
+]
+}
+]
+}
