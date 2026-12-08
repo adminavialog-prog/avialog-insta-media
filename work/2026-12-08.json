@@ -1,0 +1,36 @@
+{
+ "slides": [
+  {
+   "eyebrow": "À TOI",
+   "title": "Atterrissage *dur* : tu le signales ?",
+   "body": "Personne n'a rien vu. L'avion a l'air intact. Et pourtant."
+  },
+  {
+   "eyebrow": "CÔTÉ ATELIER",
+   "title": "Ce qu'un *mécano* va regarder",
+   "items": [
+    {"k": "Train avant", "v": "Compas tordu ou cassé, fixations du train"},
+    {"k": "Cloison pare-feu", "v": "Plis ou déformation, côté moteur"},
+    {"k": "Queue", "v": "À l'impact, elle encaisse un gros effort vers le bas"},
+    {"k": "Ailes et réservoirs", "v": "Jointures ou raccords qui peuvent se mettre à fuir"}
+   ]
+  },
+  {
+   "eyebrow": "PART-ML, ML.A.403",
+   "title": "Un défaut grave se répare *avant* le vol suivant",
+   "items": [
+    {"k": "Défaut qui met en danger la sécurité", "v": "Rectifié avant le prochain vol"},
+    {"k": "Défaut non rectifié avant le vol", "v": "Noté dans le suivi de navigabilité de l'avion, consultable par le pilote"}
+   ]
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Après un atterrissage *dur*, tu le signales ?",
+   "choices": [
+    "Oui, toujours",
+    "Seulement si je vois un dégât",
+    "Non, si l'avion a l'air intact"
+   ]
+  }
+ ]
+}
