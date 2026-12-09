@@ -1,0 +1,55 @@
+{
+ "slides": [
+  {
+   "eyebrow": "COULISSES",
+   "title": "Derrière Avialog, deux mécanos *Part‑66*. C'est quoi ?",
+   "body": "La licence européenne des mécaniciens qui certifient la maintenance de ton avion. Et elle n'est pas unique."
+  },
+  {
+   "eyebrow": "SELON L'EASA",
+   "title": "Une licence, plusieurs *catégories*",
+   "items": [
+    {
+     "k": "A",
+     "v": "Petit entretien en ligne et défauts simples"
+    },
+    {
+     "k": "B1",
+     "v": "Structure, moteur, systèmes mécaniques et électriques"
+    },
+    {
+     "k": "B2",
+     "v": "Avionique et systèmes électriques"
+    },
+    {
+     "k": "C",
+     "v": "Entretien en base"
+    }
+   ]
+  },
+  {
+   "eyebrow": "AVIATION LÉGÈRE",
+   "title": "Et pour ton avion de *club* ?",
+   "items": [
+    {
+     "k": "B3",
+     "v": "Avions non pressurisés de 2 000 kg max au décollage"
+    },
+    {
+     "k": "L",
+     "v": "Planeurs, ballons, dirigeables et avions ELA1"
+    }
+   ],
+   "body": "Le mécano qui signe pour ton avion le fait dans le périmètre de sa catégorie."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Le mécano de ton club, tu connais sa *licence* ?",
+   "choices": [
+    "Oui, je sais laquelle",
+    "Je sais qu'il en a une",
+    "Jamais posé la question"
+   ]
+  }
+ ]
+}
