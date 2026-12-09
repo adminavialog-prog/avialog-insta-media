@@ -158,16 +158,16 @@
    "note": "aucun sujet Conversation dans la banque ; reprend le meilleur post de la semaine 47 ; règle déjà vérifiée le 29/10 (programme minimal Part-ML, AMC1 ML.A.302(d))"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-23",
    "sujet": "Les coulisses d'une mise à jour d'Avialog",
    "fait": false,
-   "note": "reporté du 18/11 : publier seulement avec le contenu réel d'une mise à jour (changelog public ou info d'Alexis/Jules), sinon remplacer ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible)"
+   "note": "reporté du 18/11 : publier seulement avec le contenu réel d'une mise à jour (changelog public ou info d'Alexis/Jules), sinon remplacer ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé)"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-23",
    "sujet": "Retour d'un aéroclub ou d'un atelier inscrit",
    "fait": false,
-   "note": "repoussé : publier uniquement avec un retour réel et autorisé, sinon basculer sur Coulisses ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible)"
+   "note": "repoussé : publier uniquement avec un retour réel et autorisé, sinon basculer sur Coulisses ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé)"
   },
   {
    "date": "2026-12-10",
@@ -995,6 +995,26 @@
   {
    "date": "2026-12-08",
    "regle": "Quota Metricool : 8 publications en décembre au 08/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
+  },
+  {
+   "date": "2026-12-09",
+   "regle": "Mesuré au 09/12 (15 carrousels sur 30 jours) : portée moyenne ~13 ; en tête METAR 19, Tarifs 18, pneus 16, hélice 16, ordre de travail 15 ; en queue traçabilité 7, carburant 8, AD 9. Toujours 0 enregistrement, 0 partage, 0 commentaire : aucune règle tirable sur ces trois métriques."
+  },
+  {
+   "date": "2026-12-09",
+   "regle": "Les vues continuent de monter plusieurs jours après publication (AD 8 -> 31 vues, CO 12 -> 31 entre J+1 et J+5) : ne pas juger un post avant J+5."
+  },
+  {
+   "date": "2026-12-09",
+   "regle": "Abonnés stables à 32-34 sur 30 jours ; gains et pertes du jour non remontés (IGEV43/44 à 0)."
+  },
+  {
+   "date": "2026-12-09",
+   "regle": "Appliqué aujourd'hui : mercredi Preuve impossible sans fait public nouveau, bascule Coulisses sur l'angle fondateurs (meilleur post feed historique, 28/10 : 33 de portée, 11 interactions) avec un savoir sourcé EASA (catégories Part-66) ; CTA avialog.fr autorisé (dernier le 02/12)."
+  },
+  {
+   "date": "2026-12-09",
+   "regle": "Quota Metricool : 9 publications en décembre au 09/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
   }
  ],
  "reels_grand_public_faits": [
