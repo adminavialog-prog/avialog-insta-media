@@ -1,0 +1,8 @@
+{"slides": [
+{"eyebrow": "SAVOIR DU MÉCANO", "title": "Ton siège peut *glisser* au décollage", "body": "Sur beaucoup de Cessna monomoteurs, le siège pilote coulisse sur des rails. Mal verrouillé, il part en arrière au pire moment."},
+{"eyebrow": "LE CHIFFRE", "stat": "20", "stat_label": "accidents et 6 morts liés à un siège qui glisse sur Cessna, selon le NTSB (FAA, 2009)", "title": "Pas une *légende* de hangar"},
+{"eyebrow": "CE QUI SE PASSE", "title": "La goupille rate son *trou*", "body": "Le siège tient par des goupilles qui s'engagent dans les trous du rail. Si la goupille principale n'est pas bien engagée, le siège peut glisser, juste quand tu as besoin de tes commandes."},
+{"eyebrow": "AVANT DE DÉMARRER", "title": "Trois réflexes pour un siège *verrouillé*", "items": [{"k": "Moteur arrêté", "v": "Tu règles ton siège avant la mise en route, pas au roulage"}, {"k": "Geste posé", "v": "Un mouvement franc et lent, pour laisser le verrou s'engager"}, {"k": "Rail dégagé", "v": "Sac, câble de casque, housse : rien ne doit gêner le verrouillage"}]},
+{"eyebrow": "CÔTÉ ATELIER", "title": "Rails contrôlés toutes les *100 h*", "body": "Une consigne FAA de 2011, listée par l'EASA, impose sur ces Cessna l'inspection des rails, des trous, des galets et des goupilles toutes les 100 h ou 12 mois. Un butoir secondaire existe aussi : recommandé, pas obligatoire."},
+{"eyebrow": "À TOI", "title": "Ton siège, tu le *règles* quand ?", "choices": ["Avant de démarrer", "Au roulage, en avançant", "Je ne vérifie jamais le verrou"]}
+]}
