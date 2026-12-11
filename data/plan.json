@@ -176,10 +176,10 @@
       "note": "reporté du 12/11 au 19/11 : chiffres à sourcer (FFA, tarifs publics de clubs) sinon rester général ; reporté à nouveau le 19/11 : hors pilier Savoir du mécano et chiffres non sourcés ; remplacé par l'hélice (savoir de prévol concret) ; reporté à nouveau le 03/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le CO / chauffage cabine ; à basculer en Reel grand public (idée « Combien coûte vraiment un petit avion ») seulement avec des chiffres publics sourcés ; reporté à nouveau le 10/12 au 24/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le verrouillage du siège pilote"
     },
     {
-      "date": "2026-12-11",
+      "date": "2027-01-08",
       "sujet": "Planning aéroclub : réserver un avion sans appel ni tableau blanc",
       "fait": false,
-      "note": "reporté du 06/11 : vérifier sur avialog.fr que la réservation d'avion existe et ce qu'elle fait avant de publier, sinon remplacer ; reporté à nouveau le 20/11 : fonction de réservation toujours non vérifiable (aucune source publique trouvée), remplacé par « Défaut trouvé à la prévol » ; reporté à nouveau le 04/12 au 11/12 (fonction de réservation toujours non vérifiée), remplacé par le carrousel AD"
+      "note": "reporté du 06/11 : vérifier sur avialog.fr que la réservation d'avion existe et ce qu'elle fait avant de publier, sinon remplacer ; reporté à nouveau le 20/11 : fonction de réservation toujours non vérifiable (aucune source publique trouvée), remplacé par « Défaut trouvé à la prévol » ; reporté à nouveau le 04/12 au 11/12 (fonction de réservation toujours non vérifiée), remplacé par le carrousel AD ; reporté à nouveau le 11/12 au 08/01 (fonction de réservation toujours non vérifiée), remplacé par « 4 rôles autour de l'avion (Part-ML ML.A.201) »"
     },
     {
       "date": "2026-11-23",
@@ -349,6 +349,13 @@
       "sujet": "Ce qu'on a appris en 2026 en parlant aux pilotes sur Instagram",
       "fait": false,
       "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+    },
+    {
+      "date": "2026-12-11",
+      "pilier": "Produit",
+      "sujet": "Autour de ton avion, 4 rôles : pilote, propriétaire, atelier, CAMO (Part-ML ML.A.201)",
+      "fait": true,
+      "note": "hors banque, ajouté le 11/12 pour remplacer « Planning aéroclub » (non vérifiable) ; angle savoir réglementaire sourcé, pilier le plus performant"
     }
   ],
   "reels_grand_public_idees": [
@@ -1111,6 +1118,30 @@
     {
       "date": "2026-12-10",
       "regle": "Quota Metricool : 10 publications en décembre au 10/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-11",
+      "regle": "Mesuré au 11/12 (15 carrousels + 1 Reel sur 30 jours) : portée moyenne des carrousels Savoir du mécano 14,2 (5 posts), Produit 12,3 (3), Conversation 10,7 (3), Coulisses 8,7 (3) ; Preuve/tarifs 18 (1 seul post). Le savoir de prévol concret reste en tête, les coulisses en queue (échantillons petits, tendance à confirmer)."
+    },
+    {
+      "date": "2026-12-11",
+      "regle": "Le Reel du 15/11 garde la plus grosse portée du mois (118, 127 vues) contre 8 à 18 pour les carrousels : le Reel touche des non-abonnés, le carrousel presque seulement les 34 abonnés."
+    },
+    {
+      "date": "2026-12-11",
+      "regle": "Toujours 0 enregistrement, 0 partage, 0 commentaire sur 30 jours (15 carrousels + 1 Reel) : la question A/B/C ne déclenche aucune réponse ; aucune règle tirable sur ces métriques."
+    },
+    {
+      "date": "2026-12-11",
+      "regle": "Abonnés : 34 depuis le 06/12 (32 avant), gains et pertes du jour non remontés (IGEV43/44 à 0)."
+    },
+    {
+      "date": "2026-12-11",
+      "regle": "Appliqué aujourd'hui : vendredi Produit traité avec un angle savoir réglementaire sourcé (Part-ML ML.A.201 : prévol = commandant de bord, navigabilité = propriétaire, CAMO par contrat) puis message de fond Avialog, plutôt qu'une fonction produit non vérifiable ; pas de CTA (dernier le 09/12)."
+    },
+    {
+      "date": "2026-12-11",
+      "regle": "Quota Metricool : 11 publications en décembre au 11/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [

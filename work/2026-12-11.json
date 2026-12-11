@@ -1,0 +1,41 @@
+{
+"slides": [
+{
+"eyebrow": "PRODUIT",
+"title": "Autour de ton avion, *4* rôles. Qui fait quoi ?",
+"body": "Pilote, propriétaire, atelier, CAMO. La règle européenne Part-ML répartit les responsabilités."
+},
+{
+"eyebrow": "LE PILOTE",
+"title": "La *prévol*, c'est toi",
+"body": "Le commandant de bord répond de la bonne exécution de la visite prévol. C'est écrit noir sur blanc dans la Part-ML."
+},
+{
+"eyebrow": "LE PROPRIÉTAIRE",
+"title": "Il répond de la *navigabilité*",
+"body": "Il s'assure que l'avion ne vole que s'il est navigable et entretenu selon son programme. Pour un avion de club, le propriétaire, c'est le club."
+},
+{
+"eyebrow": "ATELIER ET CAMO",
+"title": "Chacun sa *part*",
+"items": [
+{"k": "Atelier Part-CAO", "v": "Fait l'entretien et répond des tâches qu'il réalise"},
+{"k": "CAMO", "v": "Gère le suivi de navigabilité quand le propriétaire le lui confie par contrat"}
+]
+},
+{
+"eyebrow": "AVEC AVIALOG",
+"title": "Quatre rôles, *une* info",
+"body": "Pilote, aéroclub, atelier Part-CAO et CAMO sont reliés en temps réel. Ce qui est noté sur l'avion, chacun le voit au même moment."
+},
+{
+"eyebrow": "À TOI",
+"title": "Sur ton avion, qui suit les *échéances* ?",
+"choices": [
+"Le club ou le propriétaire",
+"Une CAMO",
+"Aucune idée"
+]
+}
+]
+}
