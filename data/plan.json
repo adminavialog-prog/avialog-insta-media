@@ -359,8 +359,7 @@
     }
   ],
   "reels_grand_public_idees": [
-    "Combien coûte vraiment un petit avion (achat, entretien, heure de vol)",
-    "Le métier de mécanicien avion en 20 secondes"
+    "Combien coûte vraiment un petit avion (achat, entretien, heure de vol)"
   ],
   "apprentissages": [
     {
@@ -1162,6 +1161,30 @@
     {
       "date": "2026-12-12",
       "regle": "Quota Metricool : 12 publications en décembre au 12/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12 au rythme quotidien, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-13",
+      "regle": "Mesuré au 13/12 (15 carrousels + 1 Reel sur 30 jours) : le Reel moteur du 15/11 atteint 118 de portée et 127 vues, contre 8 à 18 de portée pour chaque carrousel (moyenne ~12) : le Reel touche environ 10 fois plus de monde et reste le seul format qui sort des 34 abonnés."
+    },
+    {
+      "date": "2026-12-13",
+      "regle": "Semaine 50 : corrosion du 07/12 et atterrissage dur du 08/12 restent en tête des carrousels (portée 13, 8 et 7 interactions) ; les posts des 09-11/12 plafonnent à 8-10 de portée à J+2/J+4 : Produit et Coulisses restent derrière le savoir mécano concret."
+    },
+    {
+      "date": "2026-12-13",
+      "regle": "Toujours 0 enregistrement, 0 partage, 0 commentaire et 0 follow attribué sur les 16 publications mesurées de 30 jours : aucune règle tirable sur ces métriques."
+    },
+    {
+      "date": "2026-12-13",
+      "regle": "Abonnés : 34 depuis le 06/12, gains/pertes non remontés (IGEV43/44 à 0 le 13/12)."
+    },
+    {
+      "date": "2026-12-13",
+      "regle": "Appliqué aujourd'hui : Reel grand public (format 10x plus large) avec mouvement dès l'image 0 (avion + clé), plans de 3 s et accroche question, recette du Reel moteur (view rate 3 s 42,1 %)."
+    },
+    {
+      "date": "2026-12-13",
+      "regle": "Quota Metricool : 13 publications en décembre au 13/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [
@@ -1179,6 +1202,11 @@
       "date": "2026-11-29",
       "idee": "Peut-on passer son brevet de pilote à 15 ans ?",
       "media": "media/2026-11-29-reel-pilote-15-ans.mp4"
+    },
+    {
+      "date": "2026-12-13",
+      "idee": "Le métier de mécanicien avion en 20 secondes",
+      "media": "media/2026-12-13-reel-mecanicien.mp4"
     }
   ]
 }
