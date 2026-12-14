@@ -284,8 +284,8 @@
       "date": "2026-12-14",
       "pilier": "Savoir du mécano",
       "sujet": "Batterie et démarrage par temps froid : ce que le mécano voudrait que tu saches",
-      "fait": false,
-      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+      "fait": true,
+      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication ; fait le 14/12 : carrousel 6 slides, sources Lycoming SI 1505 + Concorde"
     },
     {
       "date": "2026-12-15",
@@ -1185,6 +1185,26 @@
     {
       "date": "2026-12-13",
       "regle": "Quota Metricool : 13 publications en décembre au 13/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-14",
+      "regle": "Mesuré au 14/12 (semaine 50) : atterrissage dur (08/12, portée 14, 7 interactions, 32 vues) et corrosion (07/12, portée 13, 8 interactions, 32 vues) devant Part-66 (10), siège (9) et 4 rôles (9) : le savoir mécano concret de prévol reste en tête, Produit et Coulisses derrière."
+    },
+    {
+      "date": "2026-12-14",
+      "regle": "Portée feed semaine 50 : 55 sur 5 carrousels (moyenne 11), stable par rapport à la semaine 49 (moyenne ~11,5) ; aucun carrousel ne dépasse 18 de portée depuis le 18/11."
+    },
+    {
+      "date": "2026-12-14",
+      "regle": "Toujours 0 enregistrement, 0 partage, 0 commentaire et 0 follow attribué sur 30 jours (15 carrousels + 1 Reel mesurés) ; abonnés stables à 34 sur la semaine 50 : aucune règle tirable sur ces métriques."
+    },
+    {
+      "date": "2026-12-14",
+      "regle": "Appliqué aujourd'hui : savoir de prévol concret et de saison (démarrage par grand froid), chiffre officiel Lycoming en slide 2, question A/B/C sur un geste, recette des carrousels corrosion et atterrissage dur."
+    },
+    {
+      "date": "2026-12-14",
+      "regle": "Quota Metricool : 14 publications en décembre au 14/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [
