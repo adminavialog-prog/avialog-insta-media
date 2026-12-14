@@ -1,0 +1,8 @@
+{"slides": [
+{"eyebrow": "SAVOIR DU MÉCANO", "title": "Par grand froid, ton démarrage *se prépare*", "body": "Huile qui fige, batterie qui perd de sa capacité, démarreur qui force : en hiver, tout se joue avant même la mise en route."},
+{"eyebrow": "LE CHIFFRE", "stat": "-12 °C", "stat_label": "sous cette température moteur, Lycoming exige un préchauffage (-6 °C pour les moteurs de la série 76)", "title": "Le seuil du *préchauffage*"},
+{"eyebrow": "LA BATTERIE", "title": "Déchargée, elle peut *geler*", "body": "Une batterie pleine ne gèle pas. Une batterie déchargée peut geler, même par froid modéré. Au parking, master sur OFF, toujours."},
+{"eyebrow": "AU DÉMARRAGE", "title": "Trois réflexes par *temps froid*", "items": [{"k": "Démarreur", "v": "Pas plus de 5 secondes par essai, selon Lycoming"}, {"k": "Batterie froide", "v": "Elle se vide vite : Lycoming recommande une source de puissance auxiliaire"}, {"k": "Préchauffage", "v": "Air chaud par intervalles de 5 à 10 minutes, capot surveillé"}]},
+{"eyebrow": "CÔTÉ ATELIER", "title": "Une batterie qui peine, on la *signale*", "body": "Tu le dis à l'atelier : elle sera rechargée et contrôlée. Le signaler une fois, c'est éviter que le pilote suivant reste au parking."},
+{"eyebrow": "À TOI", "title": "Par grand froid, tu fais *quoi* ?", "choices": ["Je préchauffe le moteur", "J'insiste au démarreur", "Je ne vole pas l'hiver"]}
+]}
