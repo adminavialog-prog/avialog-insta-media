@@ -291,8 +291,8 @@
       "date": "2026-12-15",
       "pilier": "Conversation",
       "sujet": "Ta masse et centrage : tu la calcules à chaque vol ? Oui ou non",
-      "fait": false,
-      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+      "fait": true,
+      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication ; traité le 15/12 en carrousel 5 slides, choix A/B/C, source FAA PHAK ch. 10"
     },
     {
       "date": "2026-12-16",
@@ -1205,6 +1205,30 @@
     {
       "date": "2026-12-14",
       "regle": "Quota Metricool : 14 publications en décembre au 14/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-15",
+      "regle": "Mesuré au 15/12 sur 30 jours : les 2 Reels grand public touchent 105 et 118 personnes contre 12 en moyenne par carrousel (14 carrousels, hors celui du 14/12 trop récent), soit environ 9 fois plus."
+    },
+    {
+      "date": "2026-12-15",
+      "regle": "Reel mécanicien (13/12) : portée 105, 8 interactions dont 1 enregistrement, view rate 3 s 31,8 % ; moins retenu au départ que le Reel moteur (42,1 %) mais 2 fois plus d'interactions. 2 Reels seulement : à confirmer."
+    },
+    {
+      "date": "2026-12-15",
+      "regle": "Interactions moyennes par carrousel : Savoir du mécano 5,2 (5 posts), Conversation 5,0 (3 posts), Produit 4,3 (3 posts), Coulisses/Preuve 3,7 (3 posts). Écarts faibles sur petits volumes : tendance indicative."
+    },
+    {
+      "date": "2026-12-15",
+      "regle": "Toujours 0 enregistrement, 0 partage et 0 commentaire sur les carrousels de 30 jours ; abonnés stables à 34 au 13/12."
+    },
+    {
+      "date": "2026-12-15",
+      "regle": "Appliqué aujourd'hui : question A/B/C portée par un savoir concret (masse et centrage), situation vécue en accroche, chiffre sourcé en slide 2, angle atelier en slide 4."
+    },
+    {
+      "date": "2026-12-15",
+      "regle": "Quota Metricool : 15 publications en décembre au 15/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [
