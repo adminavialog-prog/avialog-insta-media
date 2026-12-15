@@ -1,0 +1,52 @@
+{
+ "slides": [
+  {
+   "eyebrow": "À TOI",
+   "title": "4 à bord et le plein : *ça passe ?*",
+   "body": "Avec les bagages en plus, sur beaucoup d'avions légers, c'est non. Et rien ne te le dit au parking."
+  },
+  {
+   "eyebrow": "LE CHIFFRE",
+   "stat": "72",
+   "stat_label": "kilos pour 100 litres d'essence avion, soit environ 0,72 kg par litre",
+   "title": "100 litres pèsent comme *un passager*",
+   "body": "Sièges, coffre et réservoirs tous pleins : sur beaucoup d'avions, la FAA rappelle que c'est impossible sans dépasser les limites."
+  },
+  {
+   "eyebrow": "TROP LOURD, MAL CHARGÉ",
+   "title": "Ce que *l'avion* te fait payer",
+   "items": [
+    {
+     "k": "Trop lourd",
+     "v": "Décollage plus long, montée plus faible, vitesse de décrochage plus élevée"
+    },
+    {
+     "k": "Centrage trop arrière",
+     "v": "Moins stable, et plus difficile à sortir d'un décrochage ou d'une vrille"
+    },
+    {
+     "k": "Centrage trop avant",
+     "v": "Nez lourd : arrondi difficile, voire impossible"
+    },
+    {
+     "k": "Pendant le vol",
+     "v": "Le carburant brûlé allège l'avion. Sur la plupart des petits avions, le centrage bouge peu"
+    }
+   ]
+  },
+  {
+   "eyebrow": "CÔTÉ ATELIER",
+   "title": "La masse à vide de ton avion *peut changer*",
+   "body": "Une radio en plus, une réparation, une modification : la masse et le centrage bougent. Prends la dernière fiche de pesée de ton avion, pas l'exemple du manuel de vol."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Ta masse et centrage, tu la *calcules ?*",
+   "choices": [
+    "À chaque vol",
+    "Seulement quand on est chargés",
+    "Je fais à l'œil"
+   ]
+  }
+ ]
+}
