@@ -298,8 +298,8 @@
       "date": "2026-12-16",
       "pilier": "Coulisses",
       "sujet": "Le carnet de route vu de l'atelier : ce qu'on y lit en premier",
-      "fait": false,
-      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+      "fait": true,
+      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication ; traité le 16/12 : accroche « RAS ou un trait », source FFA « Carnet de route » (document validé par la DGAC et la GTA)"
     },
     {
       "date": "2026-12-17",
@@ -1229,6 +1229,30 @@
     {
       "date": "2026-12-15",
       "regle": "Quota Metricool : 15 publications en décembre au 15/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-16",
+      "regle": "Mesuré au 16/12 sur 30 jours : portée moyenne de 12 par carrousel (15 carrousels) contre 109 (mécanicien, 13/12) et 119 (moteur, 15/11) pour les 2 Reels grand public, soit environ 9 fois plus. Le Reel reste le seul format qui sort du cercle des abonnés."
+    },
+    {
+      "date": "2026-12-16",
+      "regle": "Reel mécanicien à J+3 : 10 interactions dont 1 enregistrement, view rate 3 s 33,3 % ; deux fois plus d'interactions que le Reel moteur (5), malgré une rétention à 3 s plus faible (42,3 %). 2 Reels seulement : à confirmer."
+    },
+    {
+      "date": "2026-12-16",
+      "regle": "Carrousel grand froid (14/12) à J+2 : portée 5, 4 interactions, 11 vues ; trop récent pour conclure. Masse et centrage (15/12) publié, pas encore remonté."
+    },
+    {
+      "date": "2026-12-16",
+      "regle": "Toujours 0 enregistrement, 0 partage, 0 commentaire et 0 follow attribué sur les 15 carrousels de 30 jours ; abonnés stables à 34 au 14/12."
+    },
+    {
+      "date": "2026-12-16",
+      "regle": "Appliqué aujourd'hui : sujet Coulisses traité par un geste concret du pilote (trait ou RAS sur le carnet de route) plutôt que par un process d'atelier, pilier le plus faible en interactions ; question A/B/C sur une habitude réelle."
+    },
+    {
+      "date": "2026-12-16",
+      "regle": "Quota Metricool : 16 publications en décembre au 16/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [

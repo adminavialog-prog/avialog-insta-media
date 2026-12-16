@@ -1,0 +1,12 @@
+{"slides": [
+{"eyebrow": "COULISSES ATELIER", "title": "Vol sans problème. Tu écris *RAS* ?", "body": "Sur un avion EASA, la FFA demande autre chose. Voilà ce qu'un mécano lit dans ton carnet de route."},
+{"eyebrow": "VU DE L'ATELIER", "title": "Ce qu'on lit en *premier*", "items": [
+{"k": "Les anomalies", "v": "Ce qui s'est passé, et ce qui a été fait derrière"},
+{"k": "L'huile ajoutée", "v": "Des ajouts de plus en plus rapprochés, ça nous intéresse"},
+{"k": "Le temps de vol", "v": "Chaque vol rapproche l'avion de sa prochaine visite"}]},
+{"eyebrow": "SELON LA FFA", "title": "Un *trait* ou RAS ?", "items": [
+{"k": "Avion EASA, rien à signaler", "v": "Tu inscris un trait"},
+{"k": "Avion sous régime national", "v": "CNRA, CNSK… là, tu inscris RAS"},
+{"k": "Un événement pendant le vol", "v": "Tu le décris, puis on note les actions prises"}]},
+{"eyebrow": "À TOI", "title": "Après un vol sans problème, tu mets *quoi* ?", "choices": ["Un trait", "RAS", "Rien, je laisse la case vide"]}
+]}
