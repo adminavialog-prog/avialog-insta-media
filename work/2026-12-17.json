@@ -1,0 +1,74 @@
+{
+ "slides": [
+  {
+   "eyebrow": "SAVOIR DU MÉCANO",
+   "title": "Tes gouvernes bougent. Dans le bon *sens* ?",
+   "body": "Une gouverne peut être parfaitement libre et partir à l'envers. Un mécano te montre quoi regarder."
+  },
+  {
+   "eyebrow": "LE CHIFFRE",
+   "stat": "4",
+   "stat_label": "cas en 2 ans, dont 1 mortel, selon le NTSB (2013-2014)",
+   "title": "Commandes ou trim *mal montés*",
+   "body": "Après un passage en maintenance. Et à la prévol, les pilotes n'ont pas vu l'anomalie."
+  },
+  {
+   "eyebrow": "À LA PRÉVOL",
+   "title": "D'abord, *libres*",
+   "items": [
+    {
+     "k": "Blocage retiré",
+     "v": "Le bloque-commandes est enlevé et rangé, pas posé sur le siège"
+    },
+    {
+     "k": "Course complète",
+     "v": "Manche et palonnier jusqu'aux butées, dans toutes les directions"
+    },
+    {
+     "k": "Rien qui frotte",
+     "v": "Un point dur ou un bruit inhabituel : stop"
+    },
+    {
+     "k": "Sans coupure",
+     "v": "Interrompu en pleine vérif ? Tu la reprends au début"
+    }
+   ]
+  },
+  {
+   "eyebrow": "ENSUITE, TU REGARDES DEHORS",
+   "title": "Le bon *sens*, gouverne par gouverne",
+   "items": [
+    {
+     "k": "Manche à gauche",
+     "v": "Aileron gauche levé, aileron droit baissé"
+    },
+    {
+     "k": "Manche tiré",
+     "v": "La gouverne de profondeur se lève"
+    },
+    {
+     "k": "Pied à droite",
+     "v": "La gouverne de direction part à droite"
+    },
+    {
+     "k": "Trim",
+     "v": "Position décollage, et sens vérifié en sortie d'atelier"
+    }
+   ]
+  },
+  {
+   "eyebrow": "CÔTÉ ATELIER",
+   "title": "Sortie de maintenance : prévol *renforcée*",
+   "body": "Demande ce qui a été touché. Si c'est les commandes ou le trim, vérifie le sens de chaque gouverne avec le mécano. Un doute ? L'avion reste au sol, même si tout le monde t'attend."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Avant de décoller, tu *vérifies* quoi ?",
+   "choices": [
+    "Libres et dans le bon sens",
+    "Libres, c'est tout",
+    "Ça dépend si je suis pressé"
+   ]
+  }
+ ]
+}
