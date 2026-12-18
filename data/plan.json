@@ -312,8 +312,8 @@
       "date": "2026-12-18",
       "pilier": "Produit",
       "sujet": "Un défaut ouvert sur l'avion : qui le voit, pilote, club, atelier, CAMO",
-      "fait": false,
-      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+      "fait": true,
+      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication ; fait le 18/12 : carrousel 6 slides, angle 4 rôles (recette du 11/12), sources Part-ML ML.A.201 déjà vérifiées le 11/12 ; ML.A.403 (défauts reportés) non lisible d'ici (EASA robots, CAA login), donc non cité"
     },
     {
       "date": "2026-12-21",
@@ -1277,6 +1277,26 @@
     {
       "date": "2026-12-17",
       "regle": "Quota Metricool : 17 publications en décembre au 17/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-18",
+      "regle": "Mesuré au 18/12 sur 30 jours : 15 carrousels remontés (17/12 pas encore), portée moyenne 11,6 contre 111 pour le Reel mécanicien du 13/12 (126 vues, view rate 3 s 32,7 %) : le Reel reste environ 10 fois au-dessus."
+    },
+    {
+      "date": "2026-12-18",
+      "regle": "Par pilier (carrousels, portée / interactions moyennes) : Conversation 13,0 / 5,7 (3), Savoir du mécano 11,6 / 5,2 (5), Produit 11,3 / 4,7 (3), Coulisses 9,0 / 3,7 (3). Coulisses reste le plus faible ; Produit remonte grâce aux angles réglementaires (AD 04/12, 4 rôles 11/12 : 5 interactions chacun)."
+    },
+    {
+      "date": "2026-12-18",
+      "regle": "Toujours 0 enregistrement, 0 partage, 0 commentaire et 0 follow attribué sur les 15 carrousels de 30 jours ; abonnés stables à 34 (IGEV01 au 16/12, IGEV43/44 à 0 le 18/12)."
+    },
+    {
+      "date": "2026-12-18",
+      "regle": "Appliqué aujourd'hui : sujet Produit traité avec la recette du 11/12 (rôles réglementaires Part-ML puis Avialog qui relie tout le monde), question A/B/C sur une habitude réelle, CTA avialog.fr (dernier le 13/12)."
+    },
+    {
+      "date": "2026-12-18",
+      "regle": "Quota Metricool : 18 publications en décembre au 18/12 sur un plafond estimé à ~20 par mois ; blocage probable vers le 20/12, décision toujours en attente côté Alexis/Jules."
     }
   ],
   "reels_grand_public_faits": [

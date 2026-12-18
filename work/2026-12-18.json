@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "eyebrow": "PRODUIT",
+   "title": "Un défaut *ouvert* sur l'avion. Qui le voit ?",
+   "body": "Pas encore réparé, mais pas oublié. Entre deux vols, l'info doit arriver aux bonnes personnes."
+  },
+  {
+   "eyebrow": "LE PILOTE SUIVANT",
+   "title": "Il doit le *lire* avant sa prévol",
+   "body": "La prévol, c'est lui : la Part-ML en rend le commandant de bord responsable. Un défaut connu, il doit le savoir avant de monter à bord."
+  },
+  {
+   "eyebrow": "LE CLUB OU LE PROPRIÉTAIRE",
+   "title": "Il répond de la *navigabilité*",
+   "body": "L'avion ne vole que s'il est navigable. Pour un avion de club, le propriétaire, c'est le club : il doit savoir ce qui reste ouvert."
+  },
+  {
+   "eyebrow": "ATELIER ET CAMO",
+   "title": "Chacun sa *part*",
+   "items": [
+    {
+     "k": "Atelier Part-CAO",
+     "v": "Prépare la réparation : diagnostic, pièce, créneau"
+    },
+    {
+     "k": "CAMO",
+     "v": "Suit la navigabilité quand le propriétaire la lui confie par contrat"
+    }
+   ]
+  },
+  {
+   "eyebrow": "AVEC AVIALOG",
+   "title": "Noté *une* fois, vu par tous",
+   "body": "Ce que le pilote signale, l'aéroclub, l'atelier Part-CAO et la CAMO le voient au même moment. Pas de papier qui traîne, pas d'appel oublié."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Un défaut ouvert, tu l'apprends *comment* ?",
+   "choices": [
+    "En lisant le carnet de route",
+    "Par un message du club",
+    "Sur place, trop tard"
+   ]
+  }
+ ]
+}
