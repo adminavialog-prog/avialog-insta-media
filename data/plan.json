@@ -319,7 +319,7 @@
       "date": "2026-12-21",
       "pilier": "Savoir du mécano",
       "sujet": "Échappement et silencieux : les signes à repérer capot ouvert",
-      "fait": false,
+      "fait": true,
       "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
     },
     {
@@ -1337,6 +1337,26 @@
     {
       "date": "2026-12-20",
       "regle": "Quota Metricool : 20e publication de décembre au 20/12, plafond estimé à ~20 par mois ; le carrousel du 21/12 risque d'être refusé, décision toujours en attente côté Alexis/Jules."
+    },
+    {
+      "date": "2026-12-21",
+      "regle": "Mesuré au 21/12 sur 30 jours : 14 carrousels remontés (01 au 18/12), portée moyenne 11,2 et 4,8 interactions ; le Reel mécanicien du 13/12 reste à 111 de portée (126 vues, view rate 3 s 32,7 %), environ 10 fois au-dessus. Les chiffres n'ont presque plus bougé depuis le 20/12."
+    },
+    {
+      "date": "2026-12-21",
+      "regle": "Semaine 51 (14 au 20/12) : 47 de portée sur 5 carrousels (moyenne 9,4), en baisse face à la semaine 50 (55 sur 5, moyenne 11). Meilleur : carnet de route trait ou RAS (16/12, portée 12, 27 vues, 4 interactions) ; pire : batterie par grand froid (14/12, portée 6, 15 vues)."
+    },
+    {
+      "date": "2026-12-21",
+      "regle": "Toujours 0 enregistrement, 0 partage, 0 commentaire et 0 follow attribué sur les 14 carrousels ; abonnés stables à 34 (IGEV01 au 19/12, IGEV43/44 à 0 le 21/12). Le format carrousel plafonne autour de 10 de portée : le levier de croissance mesuré reste le Reel."
+    },
+    {
+      "date": "2026-12-21",
+      "regle": "Appliqué aujourd'hui : carrousel Savoir du mécano annoncé la veille par une story teaser (échappement et silencieux), un seul chiffre sourcé en slide 2 (étude FAA 2010 via AOPA), signes visuels concrets de prévol en slide 3."
+    },
+    {
+      "date": "2026-12-21",
+      "regle": "Quota Metricool : 21e publication de décembre programmée (plafond estimé ~20/mois) ; Metricool l'a acceptée en Pending, mais en novembre le refus « account limit » n'est apparu qu'à l'heure de publication : statut à vérifier demain."
     }
   ],
   "reels_grand_public_faits": [
