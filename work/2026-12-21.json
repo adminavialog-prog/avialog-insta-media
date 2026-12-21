@@ -1,0 +1,18 @@
+{
+ "slides": [
+  {"eyebrow": "SAVOIR DU MÉCANO", "title": "Capot ouvert, ton échappement te *parle*", "body": "Dépôt, fissure, collier desserré : un mécano te montre les signes à repérer avant le vol."},
+  {"eyebrow": "LE CHIFFRE", "stat": "92 %", "stat_label": "des cas de CO venant du silencieux : plus de 1 000 h de service (étude FAA, 2010)", "title": "Un silencieux *vieillit*", "body": "Chaleur, vibrations, corrosion : l'échappement s'use, même quand tout semble normal."},
+  {"eyebrow": "À LA PRÉVOL", "title": "Les *traces* d'une fuite", "items": [
+    {"k": "Dépôt", "v": "Poudre gris clair, gris-blanc, ou suie près d'un joint"},
+    {"k": "Fissures", "v": "Autour des soudures, des brides et des coudes"},
+    {"k": "Colliers", "v": "Desserrés, déformés ou manquants"},
+    {"k": "Tôle", "v": "Bosselée, gonflée, amincie ou percée"}]},
+  {"eyebrow": "AU BOUT DU TUYAU", "title": "Un coup de *lampe* dans la sortie", "body": "Regarde dans le tuyau d'échappement. Une chicane décrochée dans le silencieux peut boucher la sortie et faire chuter la puissance moteur."},
+  {"eyebrow": "POURQUOI C'EST SÉRIEUX", "title": "Une fuite, trois *risques*", "items": [
+    {"k": "CO en cabine", "v": "L'air du chauffage est souvent réchauffé autour du silencieux"},
+    {"k": "Feu", "v": "Des gaz très chauds sur des durites ou des câbles"},
+    {"k": "Perte de puissance", "v": "Une chicane qui obstrue la sortie"}],
+   "body": "Un doute ? L'avion reste au sol et tu le montres à un mécano."},
+  {"eyebrow": "À TOI", "title": "À la prévol, ton échappement, tu le *regardes* ?", "choices": ["Oui, par les ouvertures du capot", "Juste la sortie du tuyau", "Jamais regardé"]}
+ ]
+}
