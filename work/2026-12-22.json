@@ -1,0 +1,33 @@
+{
+ "slides": [
+  {
+   "eyebrow": "À TOI",
+   "title": "Ta prévol prend *combien de temps ?*",
+   "body": "Pas de bon chrono. Mais une prévol trop rapide laisse passer ce qui ne se rattrape pas en l'air."
+  },
+  {
+   "eyebrow": "CE QUI NE SE SAUTE PAS",
+   "title": "Quatre points, *à chaque vol*",
+   "items": [
+    {"k": "Carburant", "v": "Quantité vérifiée à vue dans les réservoirs, pas seulement à la jauge, puis purge"},
+    {"k": "Huile", "v": "Niveau à la jauge, à chaque prévol"},
+    {"k": "Gouvernes", "v": "Libres jusqu'aux butées, et dans le bon sens"},
+    {"k": "Carnet de route", "v": "Défaut ouvert ou réparation récente ? Tu le sais avant de monter"}
+   ]
+  },
+  {
+   "eyebrow": "CÔTÉ ATELIER",
+   "title": "La check-list de *ton avion*, dans son ordre",
+   "body": "La FAA le rappelle : la prévol suit le manuel de vol, ou une check-list tirée de lui, dans l'ordre fixé par le constructeur. Pressé ? On raccourcit le vol, pas la prévol."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Ta prévol, elle te prend *combien ?*",
+   "choices": [
+    "Moins de 10 minutes",
+    "Entre 10 et 20 minutes",
+    "Plus de 20 minutes"
+   ]
+  }
+ ]
+}

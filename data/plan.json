@@ -327,7 +327,7 @@
       "pilier": "Conversation",
       "sujet": "Ta prévol prend combien de temps ? A/B/C",
       "fait": false,
-      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication ; 22/12 : visuels rendus (media/2026-12-22/, 4 slides) et légende prête (work/2026-12-22-legende.txt), NON programmé : quota Metricool de décembre atteint (carrousel du 21/12 en ERROR « account limit ») ; à publier à la main ou à reprogrammer en janvier"
     },
     {
       "date": "2026-12-28",
@@ -1357,6 +1357,30 @@
     {
       "date": "2026-12-21",
       "regle": "Quota Metricool : 21e publication de décembre programmée (plafond estimé ~20/mois) ; Metricool l'a acceptée en Pending, mais en novembre le refus « account limit » n'est apparu qu'à l'heure de publication : statut à vérifier demain."
+    },
+    {
+      "date": "2026-12-22",
+      "regle": "Mesuré au 22/12 sur 30 jours : 14 carrousels (01 au 18/12), portée moyenne 11,4 et 4,9 interactions, 0 enregistrement, 0 partage, 0 commentaire, 0 follow. Reel mécanicien du 13/12 : portée 112, 127 vues, view rate 3 s 33,3 %, 1 enregistrement, soit environ 10 fois la portée d'un carrousel."
+    },
+    {
+      "date": "2026-12-22",
+      "regle": "Meilleurs carrousels de décembre en portée : atterrissage dur (08/12, 16), vent de travers (01/12, 15), corrosion (07/12) et 4 rôles (11/12, 13). Pires : batterie par grand froid (14/12, 6), pièce neuve et défaut ouvert (02/12 et 18/12, 8). Les sujets sécurité concrets restent devant les sujets produit, mais l'écart (6 à 16) est trop faible pour en faire une règle ferme."
+    },
+    {
+      "date": "2026-12-22",
+      "regle": "Abonnés stables à 34 (IGEV01 au 20/12), IGEV43/44 à 0 au 22/12 : aucun abonné gagné en décembre malgré 20 publications. Le volume de carrousels ne fait pas croître le compte ; le Reel est le seul format qui sort des abonnés."
+    },
+    {
+      "date": "2026-12-22",
+      "regle": "Quota Metricool confirmé : le carrousel du 21/12 (échappement) est en ERROR « You have reached your Metricool account limit », comme en novembre à partir de la 21e publication. Plafond = 20 publications par mois. Jusqu'au 31/12, ne plus rien programmer dans Metricool (tout partirait en erreur) : produire les visuels dans le dépôt seulement, en attendant la décision d'Alexis/Jules."
+    },
+    {
+      "date": "2026-12-22",
+      "regle": "Appliqué aujourd'hui : post question Conversation sur la durée de la prévol, appuyé sur les 4 points de prévol déjà les plus engageants (carburant, huile, gouvernes, carnet de route) ; visuels et légende prêts, non programmés à cause du quota."
+    },
+    {
+      "date": "2026-12-22",
+      "regle": "Proposition pour janvier (à valider) : 20 publications par mois maximum, en gardant le Reel grand public toutes les deux semaines et en supprimant en priorité les stories, qui ne sont pas mesurées par les connecteurs posts/reels."
     }
   ],
   "reels_grand_public_faits": [
