@@ -1,0 +1,10 @@
+{"slides": [
+{"eyebrow": "COULISSES ATELIER", "title": "Visite 100 h : ce qu'on fait à ton *avion*", "body": "Ce que prévoit le programme minimal d'inspection de l'EASA pour les avions légers, vu de l'atelier."},
+{"eyebrow": "SELON L'EASA", "title": "Chaque année ou toutes les *100 h*", "body": "Le premier des deux qui arrive. Une tolérance d'un mois ou de 10 h est possible, et la visite suivante se compte depuis la date de celle-ci."},
+{"eyebrow": "VU DE L'ATELIER", "title": "Ce qu'on *inspecte*", "items": [
+{"k": "Cellule et cabine", "v": "Structure, ailes, empennage, poste de pilotage"},
+{"k": "Train et commandes", "v": "Atterrisseurs, gouvernes, système anémométrique"},
+{"k": "Moteur et hélice", "v": "Groupe motopropulseur, carburant, boulons d'hélice"},
+{"k": "Essais", "v": "Avionique, électricité, contrôles fonctionnels"}], "body": "Chaque tâche suit le manuel d'entretien du constructeur."},
+{"eyebrow": "À TOI", "title": "La visite de ton avion, tu l'as déjà *vue* ?", "choices": ["Oui, du début à la fin", "Juste la restitution", "Jamais"]}
+]}

@@ -1,0 +1,13 @@
+Visite 100 h : on te montre ce qu'on fait à ton avion pendant que tu attends au club.
+
+Le programme minimal d'inspection de l'EASA pour les avions légers : chaque année ou toutes les 100 h, le premier des deux.
+Une tolérance d'un mois ou de 10 h existe. Attention : utiliser le mois de tolérance sur la visite annuelle peut faire expirer ton certificat d'examen de navigabilité.
+Au programme : cellule et cabine, train, gouvernes, moteur, hélice, carburant, avionique, puis les essais.
+Chaque tâche suit le manuel d'entretien du constructeur. Pas de raccourci.
+
+Et toi, la visite de ton avion, tu l'as déjà vue ? A, B ou C 👇
+A. Oui, du début à la fin
+B. Juste la restitution
+C. Jamais
+
+#aviation #pilote #avgeek #aviationfrance #pilotelife #fly #aviationlegere #PPL #aeroclub #partCAO #PartML #mecanicienaeronautique

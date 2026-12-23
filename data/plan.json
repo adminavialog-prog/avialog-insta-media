@@ -158,16 +158,16 @@
       "note": "aucun sujet Conversation dans la banque ; reprend le meilleur post de la semaine 47 ; règle déjà vérifiée le 29/10 (programme minimal Part-ML, AMC1 ML.A.302(d))"
     },
     {
-      "date": "2026-12-23",
+      "date": "2027-01-13",
       "sujet": "Les coulisses d'une mise à jour d'Avialog",
       "fait": false,
-      "note": "reporté du 18/11 : publier seulement avec le contenu réel d'une mise à jour (changelog public ou info d'Alexis/Jules), sinon remplacer ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé)"
+      "note": "reporté du 18/11 : publier seulement avec le contenu réel d'une mise à jour (changelog public ou info d'Alexis/Jules), sinon remplacer ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé) ; repoussé au 13/01 le 23/12 (toujours ni changelog ni retour autorisé), remplacé par la visite 100 h (MIP Part-ML)"
     },
     {
-      "date": "2026-12-23",
+      "date": "2027-01-13",
       "sujet": "Retour d'un aéroclub ou d'un atelier inscrit",
       "fait": false,
-      "note": "repoussé : publier uniquement avec un retour réel et autorisé, sinon basculer sur Coulisses ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé)"
+      "note": "repoussé : publier uniquement avec un retour réel et autorisé, sinon basculer sur Coulisses ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé) ; repoussé au 13/01 le 23/12 (toujours ni changelog ni retour autorisé), remplacé par la visite 100 h (MIP Part-ML)"
     },
     {
       "date": "2026-12-24",
@@ -356,6 +356,13 @@
       "sujet": "Autour de ton avion, 4 rôles : pilote, propriétaire, atelier, CAMO (Part-ML ML.A.201)",
       "fait": true,
       "note": "hors banque, ajouté le 11/12 pour remplacer « Planning aéroclub » (non vérifiable) ; angle savoir réglementaire sourcé, pilier le plus performant"
+    },
+    {
+      "date": "2026-12-23",
+      "pilier": "Coulisses",
+      "sujet": "Visite 100 h / annuelle vue de l'atelier : le programme minimal d'inspection EASA",
+      "fait": true,
+      "note": "ajouté le 23/12 ; visuels media/2026-12-23/ et légende prêts, non programmés (quota Metricool de décembre)"
     }
   ],
   "reels_grand_public_idees": [
@@ -1381,6 +1388,18 @@
     {
       "date": "2026-12-22",
       "regle": "Proposition pour janvier (à valider) : 20 publications par mois maximum, en gardant le Reel grand public toutes les deux semaines et en supprimant en priorité les stories, qui ne sont pas mesurées par les connecteurs posts/reels."
+    },
+    {
+      "date": "2026-12-23",
+      "regle": "Mesuré au 23/12 sur 30 jours (14 carrousels du 01 au 18/12) : portée stable, seul changement le carrousel gouvernes du 17/12 (12 à 13). Toujours 0 enregistrement, 0 partage, 0 commentaire, 0 follow sur les carrousels ; Reel du 13/12 inchangé (portée 112, 127 vues). Abonnés : 34, aucun gain ni perte."
+    },
+    {
+      "date": "2026-12-23",
+      "regle": "Quota Metricool : le carrousel du 21/12 est toujours en ERROR « account limit » le 23/12. Règle du 22/12 maintenue : rien de programmé dans Metricool avant le 01/01, visuels et légendes préparés dans le dépôt (21, 22 et 23/12 en attente)."
+    },
+    {
+      "date": "2026-12-23",
+      "regle": "Appliqué aujourd'hui : mercredi Coulisses (pas de fait public vérifiable pour Preuve), sujet atelier evergreen et non saisonnier, pour rester publiable en janvier ; aucun chiffre hors du texte EASA (annuel/100 h, tolérance 1 mois ou 10 h)."
     }
   ],
   "reels_grand_public_faits": [
