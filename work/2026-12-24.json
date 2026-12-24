@@ -1,0 +1,13 @@
+{"slides": [
+{"eyebrow": "SAVOIR DU MÉCANO", "title": "Ton avion vole peu cet hiver ? Ton *huile* prend l'eau", "body": "Vols courts, avion au parking : un mécano t'explique ce qui se passe dans ton moteur."},
+{"eyebrow": "DANS LE CARTER", "title": "De l'eau et des *acides*", "body": "La combustion produit de l'eau et des acides. Si l'huile ne chauffe pas assez, ils restent dedans. Selon Lycoming, un moteur qui vole peu accumule rouille et corrosion à l'intérieur."},
+{"eyebrow": "SELON LYCOMING", "stat": "74 °C", "stat_label": "environ (165 °F) : la température d'huile à atteindre pour chasser l'eau", "title": "Le meilleur remède : *voler*", "body": "En vol, l'huile chauffe assez pour vaporiser l'eau et la plupart des acides."},
+{"eyebrow": "FAUSSE BONNE IDÉE", "title": "Faire tourner le moteur au *sol*", "items": [
+{"k": "Condensation", "v": "Un point fixe court chauffe les pièces et favorise la condensation"},
+{"k": "Points chauds", "v": "Au sol, les cylindres refroidissent mal"},
+{"k": "Acides", "v": "L'eau reste dans l'huile et finit en acide"}], "body": "Pour Lycoming comme pour l'autorité australienne, ça ne remplace pas un vol."},
+{"eyebrow": "CÔTÉ ATELIER", "title": "La vidange se compte aussi en *mois*", "items": [
+{"k": "50 h", "v": "Vidange et filtre, moteur Lycoming à filtre à passage intégral"},
+{"k": "4 mois", "v": "Maximum entre deux vidanges, même si l'avion a très peu volé"}], "body": "Le filtre ne retire ni l'eau ni les acides : seule la vidange les élimine. Sur ton avion, c'est le manuel de ton moteur qui fait foi."},
+{"eyebrow": "À TOI", "title": "Cet hiver, ton avion vole *combien* ?", "choices": ["Chaque semaine", "Une ou deux fois par mois", "Presque pas"]}
+]}

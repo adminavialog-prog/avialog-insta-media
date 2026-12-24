@@ -170,10 +170,10 @@
       "note": "repoussé : publier uniquement avec un retour réel et autorisé, sinon basculer sur Coulisses ; repoussé au 09/12 le 25/11 (toujours ni changelog ni retour autorisé disponible) ; repoussé au 23/12 le 09/12 (toujours ni changelog ni retour autorisé) ; repoussé au 13/01 le 23/12 (toujours ni changelog ni retour autorisé), remplacé par la visite 100 h (MIP Part-ML)"
     },
     {
-      "date": "2026-12-24",
+      "date": "2027-01-07",
       "sujet": "Ce que coûte vraiment une heure de vol en aéroclub",
       "fait": false,
-      "note": "reporté du 12/11 au 19/11 : chiffres à sourcer (FFA, tarifs publics de clubs) sinon rester général ; reporté à nouveau le 19/11 : hors pilier Savoir du mécano et chiffres non sourcés ; remplacé par l'hélice (savoir de prévol concret) ; reporté à nouveau le 03/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le CO / chauffage cabine ; à basculer en Reel grand public (idée « Combien coûte vraiment un petit avion ») seulement avec des chiffres publics sourcés ; reporté à nouveau le 10/12 au 24/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le verrouillage du siège pilote"
+      "note": "reporté du 12/11 au 19/11 : chiffres à sourcer (FFA, tarifs publics de clubs) sinon rester général ; reporté à nouveau le 19/11 : hors pilier Savoir du mécano et chiffres non sourcés ; remplacé par l'hélice (savoir de prévol concret) ; reporté à nouveau le 03/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le CO / chauffage cabine ; à basculer en Reel grand public (idée « Combien coûte vraiment un petit avion ») seulement avec des chiffres publics sourcés ; reporté à nouveau le 10/12 au 24/12 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par le verrouillage du siège pilote ; reporté à nouveau le 24/12 au 07/01 (hors pilier du jeudi, chiffres toujours non sourcés) : remplacé par l'huile moteur en hiver"
     },
     {
       "date": "2027-01-08",
@@ -333,8 +333,8 @@
       "date": "2026-12-28",
       "pilier": "Savoir du mécano",
       "sujet": "Huile moteur en hiver : condensation et vols courts",
-      "fait": false,
-      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication"
+      "fait": true,
+      "note": "ajouté le 10/12 (banque épuisée hors sujets bloqués) ; inspiré des apprentissages : savoirs de prévol concrets en tête ; tout chiffre à sourcer avant publication ; 24/12 : avancé au jeudi 24/12 (sujet du jour toujours bloqué), visuels rendus (media/2026-12-24/, 6 slides) et légende prête, NON programmé (quota Metricool de décembre)"
     },
     {
       "date": "2026-12-29",
@@ -1400,6 +1400,18 @@
     {
       "date": "2026-12-23",
       "regle": "Appliqué aujourd'hui : mercredi Coulisses (pas de fait public vérifiable pour Preuve), sujet atelier evergreen et non saisonnier, pour rester publiable en janvier ; aucun chiffre hors du texte EASA (annuel/100 h, tolérance 1 mois ou 10 h)."
+    },
+    {
+      "date": "2026-12-24",
+      "regle": "Mesuré au 24/12 sur 30 jours : 14 carrousels (01 au 18/12), seul changement le carrousel défaut ouvert du 18/12 (portée 8 à 9). Toujours 0 enregistrement, 0 partage, 0 commentaire, 0 follow ; Reel du 13/12 inchangé (portée 112, 127 vues, 1 enregistrement). Abonnés : 34, 0 gagné, 0 perdu."
+    },
+    {
+      "date": "2026-12-24",
+      "regle": "Quota Metricool : carrousel du 21/12 toujours en ERROR « account limit » le 24/12. Règle maintenue : rien de programmé dans Metricool avant le 01/01 ; 4 publications prêtes dans le dépôt (21, 22, 23 et 24/12) à répartir en janvier dans le plafond de 20/mois."
+    },
+    {
+      "date": "2026-12-24",
+      "regle": "Appliqué aujourd'hui : jeudi Savoir du mécano sur un sujet moteur concret (huile et vols courts), même famille que les carrousels les mieux placés de décembre (atterrissage dur, corrosion, vent de travers) ; un seul chiffre en visuel, sourcé Lycoming."
     }
   ],
   "reels_grand_public_faits": [
