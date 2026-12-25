@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "eyebrow": "PRODUIT",
+   "title": "Ton avion est à l'*atelier*. Il revient quand ?",
+   "body": "Visite, réparation, pièce en attente : entre le hangar et le club, l'info se perd vite."
+  },
+  {
+   "eyebrow": "LE PILOTE",
+   "title": "Il veut savoir s'il *vole* samedi",
+   "body": "Sans nouvelle, il appelle le club. Le club appelle l'atelier. Et tout le monde attend."
+  },
+  {
+   "eyebrow": "L'ATELIER PART-CAO",
+   "title": "Il *signe* la remise en service",
+   "body": "Entretien terminé, l'atelier délivre un certificat de remise en service (CRS). La Part-ML l'exige après l'entretien."
+  },
+  {
+   "eyebrow": "AÉROCLUB ET CAMO",
+   "title": "Chacun doit le *savoir*",
+   "items": [
+    {
+     "k": "Aéroclub",
+     "v": "Prévient ses pilotes et réorganise les vols"
+    },
+    {
+     "k": "CAMO",
+     "v": "Met à jour le suivi de navigabilité quand le propriétaire le lui confie"
+    }
+   ]
+  },
+  {
+   "eyebrow": "AVEC AVIALOG",
+   "title": "Noté à l'atelier, *vu* par tous",
+   "body": "Ce que l'atelier Part-CAO note sur l'avion, les pilotes, l'aéroclub et la CAMO le voient en temps réel. Plus besoin d'appeler pour savoir."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Fin de visite, tu le sais *comment* ?",
+   "choices": [
+    "Par un message du club",
+    "En appelant l'atelier",
+    "En le voyant au parking"
+   ]
+  }
+ ]
+}
