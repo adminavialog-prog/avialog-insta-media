@@ -1443,6 +1443,18 @@
     {
       "date": "2026-12-26",
       "regle": "Appliqué aujourd'hui : story quiz du samedi en rappel d'un carrousel déjà publié et sourcé (carnet de route, 16/12, l'un des deux carrousels les mieux placés de la semaine du 14/12 avec 14 de portée) ; aucun chiffre en visuel. Données toujours trop maigres (portée de 6 à 16) pour départager les sujets entre eux : seul l'écart Reel/carrousel est net."
+    },
+    {
+      "date": "2026-12-27",
+      "regle": "Mesuré au 27/12 sur 30 jours : 14 carrousels (01 au 18/12), portée inchangée depuis le 26/12 (6 à 16, moyenne 12,0) ; les vues continuent de monter lentement sur les carrousels des 15 au 18/12 (25 à 31 vues, +2 à +6 en deux jours). Toujours 0 enregistrement, 0 partage, 0 commentaire, 0 follow sur les carrousels ; Reel du 13/12 stable (portée 112, 127 vues, view rate 3 s 33,3 %, 1 enregistrement). Abonnés : 35 (dernier relevé 25/12), 0 gagné, 0 perdu remontés."
+    },
+    {
+      "date": "2026-12-27",
+      "regle": "Quota Metricool : rien de programmé dans Metricool aujourd'hui (aucune publication en attente pour les 27 et 28/12, carrousel du 21/12 resté en ERROR « account limit »). Règle maintenue jusqu'au 01/01 ; 7 publications prêtes dans le dépôt (21 au 27/12)."
+    },
+    {
+      "date": "2026-12-27",
+      "regle": "Appliqué aujourd'hui : dimanche semaine ISO 52 paire, Reel grand public. L'idée restante (coût d'un petit avion) n'est toujours pas sourçable : remplacée par les feux de navigation (rouge à gauche, vert à droite, sources FAR 23.1385/23.1387 et SERA.3215), sujet visuel et evergreen. Recommandation pour janvier : ce Reel passe en tête des publications à programmer, puisque le Reel touche environ 9 fois plus de monde qu'un carrousel."
     }
   ],
   "reels_grand_public_faits": [
@@ -1465,6 +1477,12 @@
       "date": "2026-12-13",
       "idee": "Le métier de mécanicien avion en 20 secondes",
       "media": "media/2026-12-13-reel-mecanicien.mp4"
+    },
+    {
+      "date": "2026-12-27",
+      "idee": "Pourquoi un avion a un feu rouge à gauche et un feu vert à droite",
+      "media": "media/2026-12-27-reel-feux-navigation.mp4",
+      "note": "NON PROGRAMMÉ : quota Metricool de décembre atteint ; légende dans work/2026-12-27-legende.txt ; couverture vers 20,5 s (plan logo) ; à programmer en janvier en priorité (seul format qui sort des abonnés)"
     }
   ]
 }

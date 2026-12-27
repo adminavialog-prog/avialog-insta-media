@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BC;src:url('../fonts/BarlowCondensed-ExtraBold.ttf');font-weight:800}
+@font-face{font-family:BC;src:url('../fonts/BarlowCondensed-SemiBold.ttf');font-weight:600}
+@font-face{font-family:SM;src:url('../fonts/SpaceMono-Bold.ttf');font-weight:700}
+@font-face{font-family:SM;src:url('../fonts/SpaceMono-Regular.ttf');font-weight:400}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#080a12;color:#f4f4f5;overflow:hidden;font-family:BC}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px;animation:drift 24s linear both}
+@keyframes drift{to{background-position:0 600px}}
+.glow{position:absolute;width:1300px;height:1300px;left:-110px;top:310px;background:radial-gradient(circle,rgba(249,115,22,.18),transparent 60%);animation:pulse 4s ease-in-out infinite alternate}
+@keyframes pulse{to{transform:scale(1.15);opacity:.7}}
+.br{position:absolute;width:90px;height:90px;border:0 solid #F97316}
+.tl{left:60px;top:220px;border-width:7px 0 0 7px}.tr{right:60px;top:220px;border-width:7px 7px 0 0}
+.bl{left:60px;bottom:300px;border-width:0 0 7px 7px}.brr{right:60px;bottom:300px;border-width:0 7px 7px 0}
+.stripes{position:absolute;left:0;right:0;bottom:0;height:22px;background:repeating-linear-gradient(-45deg,#F97316 0 26px,transparent 26px 52px);animation:slide 24s linear both}
+@keyframes slide{to{background-position:520px 0}}
+.top{position:absolute;left:120px;right:120px;top:300px;display:flex;justify-content:space-between;font-family:SM;font-size:28px;letter-spacing:6px;color:#a1a1aa}
+.top b{color:#F97316}
+.scene{position:absolute;left:120px;right:120px;top:560px;height:820px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.eyebrow{font-family:SM;font-weight:700;font-size:34px;letter-spacing:8px;color:#F97316;margin-bottom:34px}
+h1{font-weight:800;text-transform:uppercase;line-height:.92;font-size:150px;letter-spacing:-2px}
+h1.s{font-size:120px}
+.o{color:#F97316}
+.sub{font-family:BC;font-weight:600;font-size:56px;color:#d4d4d8;margin-top:36px;line-height:1.15}
+.check{display:flex;align-items:center;gap:40px}
+.box{width:120px;height:120px;border:7px solid #F97316;border-radius:18px;flex:none;position:relative}
+.box:after{content:"";position:absolute;left:32px;top:10px;width:34px;height:66px;border:solid #F97316;border-width:0 14px 14px 0;transform:rotate(45deg);opacity:0;animation:tick .25s ease-out both;animation-delay:inherit}
+.count{font-family:SM;font-size:30px;color:#71717a;margin-top:40px;letter-spacing:4px}
+.logo{font-weight:800;font-size:220px;letter-spacing:2px;line-height:1}.logo b{color:#F97316}
+.url{font-family:SM;font-weight:700;font-size:44px;color:#080a12;background:#F97316;display:inline-block;padding:22px 38px;border-radius:14px;margin-top:50px}
+@keyframes inout{0%{opacity:0;transform:translateY(60px)}8%{opacity:1;transform:none}88%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-40px)}}
+@keyframes inhold{0%{opacity:0;transform:translateY(60px)}10%{opacity:1;transform:none}100%{opacity:1;transform:none}}
+@keyframes tick{from{opacity:0;transform:rotate(45deg) scale(.3)}to{opacity:1;transform:rotate(45deg) scale(1)}}
+
+@keyframes hookout{0%{opacity:1;transform:none}88%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-40px)}}
+.steps{display:flex;flex-direction:column;gap:30px;margin-top:40px}
+.st{display:flex;align-items:center;gap:30px;font-weight:800;font-size:74px;text-transform:uppercase;line-height:1;opacity:0;animation:inhold .4s ease both}
+.dot{width:58px;height:58px;border-radius:50%;flex:none}
+.r{background:#ef4444;box-shadow:0 0 30px 8px rgba(239,68,68,.6)}
+.g{background:#22c55e;box-shadow:0 0 30px 8px rgba(34,197,94,.6)}
+.w{background:#f4f4f5;box-shadow:0 0 30px 8px rgba(244,244,245,.5)}
+.pair{display:flex;gap:8px;flex:none}.pair .dot{width:44px;height:44px}
+.red{color:#ef4444}.grn{color:#22c55e}
+.top-view{width:840px;height:430px;position:relative;margin-bottom:40px;flex:none}
+.tall{top:430px;height:1100px}
+.top-view svg{position:absolute;left:170px;top:0;width:500px;height:430px}
+.nl{position:absolute;width:44px;height:44px;border-radius:50%;opacity:0;animation:on .4s ease both}
+@keyframes on{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:.25}}
+.big2{font-size:300px;line-height:.85}
+.spark{position:absolute;left:50%;top:50%;width:900px;height:900px;margin:-450px;background:radial-gradient(circle,rgba(249,115,22,.4),transparent 55%);opacity:0;animation:flash .35s ease-out both}
+@keyframes flash{0%{opacity:0}30%{opacity:1}100%{opacity:0}}
+</style></head><body>
+<div class="grid"></div><div class="glow"></div>
+<div class="br tl"></div><div class="br tr"></div><div class="br bl"></div><div class="br brr"></div>
+<div class="top"><span>avia<b>log</b></span><span>AVIATION LÉGÈRE</span></div>
+<div class="scene tall" style="animation:hookout 2.6s ease both 0s">
+<div class="top-view"><svg viewBox="0 0 500 430" xmlns="http://www.w3.org/2000/svg"><path d="M250 20 Q268 20 270 70 L272 160 L490 190 L490 225 L272 220 L266 340 L330 360 L330 385 L250 378 L170 385 L170 360 L234 340 L228 220 L10 225 L10 190 L228 160 L230 70 Q232 20 250 20 Z" fill="#27272a" stroke="#a1a1aa" stroke-width="5"/></svg><div class="nl r" style="left:158px;top:186px;animation-delay:0s"></div><div class="nl g" style="left:638px;top:186px;animation-delay:0s"></div></div>
+<div class="eyebrow">LA NUIT, DANS LE CIEL</div><h1 class="s">Pourquoi un feu <span class="red">rouge</span> et un feu <span class="grn">vert</span>&nbsp;?</h1>
+</div>
+<div class="scene tall" style="animation:inout 4.0s ease both 2.6s">
+<div class="top-view"><svg viewBox="0 0 500 430" xmlns="http://www.w3.org/2000/svg"><path d="M250 20 Q268 20 270 70 L272 160 L490 190 L490 225 L272 220 L266 340 L330 360 L330 385 L250 378 L170 385 L170 360 L234 340 L228 220 L10 225 L10 190 L228 160 L230 70 Q232 20 250 20 Z" fill="#27272a" stroke="#a1a1aa" stroke-width="5"/></svg><div class="nl r" style="left:158px;top:186px;animation-delay:2.9s"></div><div class="nl g" style="left:638px;top:186px;animation-delay:3.4s"></div><div class="nl w" style="left:398px;top:370px;animation-delay:3.9s"></div></div>
+<div class="eyebrow">VU DE DESSUS</div><h1 class="s"><span class="red">Rouge</span> à gauche, <span class="grn">vert</span> à droite.</h1><div class="sub">Au bout des ailes. Et un feu blanc à l'arrière.</div>
+</div>
+<div class="spark" style="animation-delay:6.6s"></div>
+<div class="scene" style="animation:inout 4.0s ease both 6.6s">
+<div class="eyebrow">CHAQUE FEU A SON SECTEUR</div><h1 class="big2"><span class="o">110°</span></h1><div class="sub">vers l'avant pour le rouge, pareil pour le vert. Le blanc couvre 140° vers l'arrière.</div>
+</div>
+<div class="scene" style="animation:inout 5.6s ease both 10.6s">
+<div class="eyebrow">CE QUE TU VOIS</div>
+<div class="steps">
+<div class="st" style="animation-delay:10.9s"><span class="dot r"></span>Son côté gauche</div>
+<div class="st" style="animation-delay:11.9s"><span class="dot g"></span>Son côté droit</div>
+<div class="st" style="animation-delay:12.9s"><span class="pair"><span class="dot r"></span><span class="dot g"></span></span>Il vient vers toi</div>
+<div class="st" style="animation-delay:13.9s"><span class="dot w"></span>Tu es derrière lui</div>
+</div></div>
+<div class="scene" style="animation:inout 3.4s ease both 16.2s">
+<div class="eyebrow">LA RÈGLE</div><h1 class="s">La nuit, <span class="o">feux allumés.</span></h1><div class="sub">En Europe, les règles de l'air SERA imposent les feux de navigation la nuit.</div>
+</div>
+<div class="scene" style="animation:inhold 4.0s ease both 19.6s">
+<div class="logo">avia<b>log</b></div><div class="sub">Fait par des mécanos, pour l'aviation légère.</div><div><span class="url">avialog.fr</span></div>
+</div>
+<div class="stripes"></div>
+</body></html>
