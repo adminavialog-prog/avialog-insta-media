@@ -1,0 +1,14 @@
+Ta balise de détresse peut se déclencher toute seule. Tu t'en rendrais compte ?
+
+Une balise 406 MHz activée envoie tout de suite une alerte au système satellite Cospas-Sarsat.
+Atterrissage dur, voltige, avion déplacé au sol ou en maintenance : selon la FAA, elle peut partir sans accident.
+En fin de vol, avant de couper le moteur, écoute le 121,5 MHz. Tu l'entends ? Coupe ta balise pour voir si c'est elle, et appelle le 191 au plus vite.
+Côté atelier : seul l'autotest du constructeur est autorisé. Déclencher une balise pour tester, c'est interdit.
+Et ta balise doit être enregistrée au registre français des balises, avec les bonnes coordonnées.
+
+Et toi, en fin de vol, tu écoutes le 121,5 ? A, B ou C 👇
+A. Oui, à chaque vol
+B. Parfois
+C. Jamais pensé
+
+#aviation #pilote #avgeek #aviationfrance #pilotelife #fly #aviationlegere #PPL #LAPL #aeroclub #ELT #securitedesvols #mecanicienaeronautique

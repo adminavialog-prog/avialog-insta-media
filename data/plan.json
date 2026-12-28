@@ -370,6 +370,83 @@
       "sujet": "Ton avion est à l'atelier : qui sait quand il revient ?",
       "fait": false,
       "note": "ajouté le 25/12 (Produit du vendredi, planning aéroclub toujours bloqué) ; visuels rendus (media/2026-12-25/, 6 slides) et légende prête (work/2026-12-25-legende.txt), NON programmé : quota Metricool de décembre atteint ; à publier à la main ou à reprogrammer en janvier"
+    },
+    {
+      "date": "2026-12-28",
+      "pilier": "Savoir du mécano",
+      "sujet": "Balise de détresse (ELT) : fausses alertes, écoute du 121,5 et autotest",
+      "fait": true,
+      "note": "ajouté le 28/12 (banque épuisée hors sujets bloqués) ; visuels rendus (media/2026-12-28/, 6 slides) et légende prête (work/2026-12-28-legende.txt), NON programmé : quota Metricool de décembre atteint ; à publier à la main ou en janvier"
+    },
+    {
+      "date": "2027-01-04",
+      "pilier": "Savoir du mécano",
+      "sujet": "Ceintures et harnais : ce qu'on regarde à la prévol et à l'atelier",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-05",
+      "pilier": "Conversation",
+      "sujet": "Tu fais ta prévol avant ou après avoir rempli le carnet de route ? A/B/C",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-06",
+      "pilier": "Coulisses",
+      "sujet": "Ce qu'on lit en premier dans un dossier avion qui arrive à l'atelier",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-11",
+      "pilier": "Savoir du mécano",
+      "sujet": "Antennes et câbles radio : les signes d'un problème visibles à la prévol",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-12",
+      "pilier": "Conversation",
+      "sujet": "Tu as déjà refusé un avion à la prévol ? Oui ou non",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-14",
+      "pilier": "Savoir du mécano",
+      "sujet": "Freins chauds et roulage : ce que le pilote peut éviter",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-15",
+      "pilier": "Produit",
+      "sujet": "Un autotest ELT ou une échéance d'équipement : qui le suit, pilote, club, atelier, CAMO",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-18",
+      "pilier": "Savoir du mécano",
+      "sujet": "Pare-brise en plexiglas : nettoyage et rayures, les gestes qui l'abîment",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-20",
+      "pilier": "Coulisses",
+      "sujet": "Le premier vol après une visite : ce que l'atelier attend du pilote",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+    },
+    {
+      "date": "2027-01-21",
+      "pilier": "Savoir du mécano",
+      "sujet": "Démarrage moteur noyé ou froid : ce que le mécano voit ensuite",
+      "fait": false,
+      "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
     }
   ],
   "reels_grand_public_idees": [
@@ -1455,6 +1532,18 @@
     {
       "date": "2026-12-27",
       "regle": "Appliqué aujourd'hui : dimanche semaine ISO 52 paire, Reel grand public. L'idée restante (coût d'un petit avion) n'est toujours pas sourçable : remplacée par les feux de navigation (rouge à gauche, vert à droite, sources FAR 23.1385/23.1387 et SERA.3215), sujet visuel et evergreen. Recommandation pour janvier : ce Reel passe en tête des publications à programmer, puisque le Reel touche environ 9 fois plus de monde qu'un carrousel."
+    },
+    {
+      "date": "2026-12-28",
+      "regle": "Mesuré au 28/12 sur 30 jours : 14 carrousels (01 au 18/12), portée 6 à 16 (moyenne 12,1), 13 à 41 vues ; seule évolution, carnet de route (16/12) à 15 de portée et 32 vues. Toujours 0 enregistrement, 0 partage, 0 commentaire, 0 follow sur les carrousels. Reel du 13/12 stable (112 de portée, 127 vues, view rate 3 s 33,3 %, 1 enregistrement). Abonnés : 35 (dernier relevé 26/12), 0 gagné, 0 perdu remontés au 28/12."
+    },
+    {
+      "date": "2026-12-28",
+      "regle": "Semaine 52 : aucune publication sortie sur Instagram (quota Metricool atteint depuis le 21/12). Le compte ne bouge plus sans publication : portée nulle hors stock ancien, abonnés stables. Reprise au 01/01 : programmer d'abord le Reel feux de navigation (27/12), puis les carrousels Savoir du mécano en stock (échappement 21/12, huile 24/12, ELT 28/12)."
+    },
+    {
+      "date": "2026-12-28",
+      "regle": "Appliqué aujourd'hui : banque épuisée pour le pilier Savoir du mécano, 10 sujets ajoutés (janvier). Choix du lundi : balise ELT, savoir concret qui relie pilote (écoute 121,5) et atelier (autotest, enregistrement), même recette que les carrousels les mieux placés (gouvernes, carnet de route) ; aucun chiffre ambigu en visuel."
     }
   ],
   "reels_grand_public_faits": [

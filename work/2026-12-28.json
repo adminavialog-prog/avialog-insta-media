@@ -1,0 +1,14 @@
+{"slides": [
+{"eyebrow": "SAVOIR DU MÉCANO", "title": "Ta *balise* de détresse peut partir toute seule. Tu le saurais ?", "body": "L'ELT de ton avion, expliquée par un mécano."},
+{"eyebrow": "EN 406 MHZ", "title": "L'alerte part *tout de suite*", "body": "Une balise 406 MHz activée envoie sans délai une alerte au système satellite Cospas-Sarsat. Depuis le 1er février 2009, les satellites n'écoutent plus le 121,5 MHz."},
+{"eyebrow": "SELON LA FAA", "title": "Elle peut partir *sans accident*", "items": [
+{"k": "Atterrissage dur", "v": "Le choc suffit parfois à la déclencher"},
+{"k": "Voltige", "v": "Les accélérations aussi"},
+{"k": "Au sol", "v": "Avion déplacé ou en maintenance"}]},
+{"eyebrow": "FIN DE VOL", "title": "*121,5* avant de couper le moteur", "body": "Avant d'arrêter le moteur, écoute le 121,5 MHz. Tu entends une balise ? Coupe la tienne pour voir si c'est elle, et préviens au plus vite le 191, le service d'urgence aéronautique."},
+{"eyebrow": "CÔTÉ ATELIER", "title": "On *teste*, on ne déclenche pas", "items": [
+{"k": "Autotest", "v": "Seul l'autotest prévu par le constructeur est autorisé"},
+{"k": "Déclenchement", "v": "Activer la balise pour tester est strictement interdit"},
+{"k": "Registre", "v": "Enregistrement obligatoire au registre français des balises, à mettre à jour si l'avion change de main"}]},
+{"eyebrow": "À TOI", "title": "En fin de vol, tu écoutes le *121,5* ?", "choices": ["Oui, à chaque vol", "Parfois", "Jamais pensé"]}
+]}
