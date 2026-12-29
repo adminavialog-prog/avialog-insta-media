@@ -1,0 +1,33 @@
+{
+ "slides": [
+  {
+   "eyebrow": "À TOI",
+   "title": "Tu voles avec un *détecteur de CO* ?",
+   "body": "Le monoxyde de carbone ne se voit pas et ne se sent pas. En hiver, chauffage en marche, le risque augmente."
+  },
+  {
+   "eyebrow": "CE QUE DIT L'EASA",
+   "title": "Pas obligatoire, mais *recommandé*",
+   "items": [
+    {"k": "Pour qui", "v": "Avions et hélicoptères légers à moteur à combustion ou chauffage à combustion"},
+    {"k": "Quoi", "v": "Un détecteur actif, qui t'alerte par un son ou un signal visuel"},
+    {"k": "Norme", "v": "Conforme ETSO-2C48a"},
+    {"k": "Statut", "v": "Une recommandation de sécurité, pas une obligation"}
+   ]
+  },
+  {
+   "eyebrow": "CÔTÉ ATELIER",
+   "title": "Une alarme, *pas un diagnostic*",
+   "body": "Le détecteur te prévient. La source, souvent une fuite d'échappement qui passe par le chauffage, c'est à l'atelier de la trouver. Il se déclenche ? Chauffage coupé, air frais, atterrissage, et l'avion chez un mécano."
+  },
+  {
+   "eyebrow": "À TOI",
+   "title": "Dans ton avion, *tu as quoi* ?",
+   "choices": [
+    "Un détecteur qui sonne",
+    "Une pastille qui change de couleur",
+    "Rien du tout"
+   ]
+  }
+ ]
+}
