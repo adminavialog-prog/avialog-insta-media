@@ -397,7 +397,7 @@
    "pilier": "Coulisses",
    "sujet": "Ce qu'on lit en premier dans un dossier avion qui arrive à l'atelier",
    "fait": false,
-   "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+   "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication ; reporté le 30/12 : ML.A.305 (dossier de maintien de navigabilité) non lisible d'ici (CAA UK derrière connexion, EASA bloque la lecture), à sourcer autrement avant publication"
   },
   {
    "date": "2027-01-11",
@@ -438,8 +438,8 @@
    "date": "2027-01-20",
    "pilier": "Coulisses",
    "sujet": "Le premier vol après une visite : ce que l'atelier attend du pilote",
-   "fait": false,
-   "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication"
+   "fait": true,
+   "note": "ajouté le 28/12 (banque épuisée) ; inspiré des apprentissages : savoirs de prévol concrets, angle mécano ; tout chiffre et toute règle à sourcer avant publication ; avancé et réalisé le 30/12 (visuels media/2026-12-30/, légende work/2026-12-30-legende.txt), NON programmé : quota Metricool de décembre"
   },
   {
    "date": "2027-01-21",
@@ -1556,6 +1556,18 @@
   {
    "date": "2026-12-29",
    "regle": "Appliqué aujourd'hui : sujet Conversation de la banque gardé (détecteur de CO), saison et lien direct avec l'échappement et le CO déjà traités ; aucun chiffre en visuel, seule la recommandation EASA SIB 2020-01R1 (non obligatoire) est citée. Toujours rien de programmé dans Metricool jusqu'au 01/01 (quota)."
+  },
+  {
+   "date": "2026-12-30",
+   "regle": "Mesuré au 30/12 sur 30 jours : chiffres identiques au 29/12. 14 carrousels (01 au 18/12), portée 6 à 16 (moyenne 12,1), 13 à 41 vues, 0 enregistrement, 0 partage, 0 commentaire, 0 follow. Reel du 13/12 : 113 de portée, 128 vues, 11 interactions, 1 enregistrement, view rate 3 s 33 %. Abonnés : 35 (dernier relevé 28/12), 0 gagné, 0 perdu au 30/12. Sans publication depuis le 18/12, le compte est à l'arrêt."
+  },
+  {
+   "date": "2026-12-30",
+   "regle": "Règle confirmée (14 carrousels mesurés) : le Reel touche environ 9 fois plus de monde qu'un carrousel (113 contre 12 de portée moyenne) ; parmi les carrousels, les savoirs concrets pilote-atelier (atterrissage dur, carnet de route, gouvernes, vent de travers : 15-16 de portée) devancent les sujets réglementaires ou produit (AD 11, défaut ouvert 11, Part-66 12). Le carrousel ne génère ni enregistrement ni commentaire à ce niveau d'audience."
+  },
+  {
+   "date": "2026-12-30",
+   "regle": "Appliqué aujourd'hui : mercredi Coulisses (Preuve sans nouveau fait public vérifiable). Sujet « dossier avion à l'atelier » reporté faute de source lisible ; remplacé par « premier vol après une visite », qui reprend la recette des carrousels les mieux placés (gouvernes, carnet de route) avec des sources déjà vérifiées. Toujours rien de programmé avant le 01/01 (quota)."
   }
  ],
  "reels_grand_public_faits": [

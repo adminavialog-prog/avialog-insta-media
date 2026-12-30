@@ -1,0 +1,10 @@
+{"slides": [
+{"eyebrow": "COULISSES ATELIER", "title": "Ton avion sort de *visite*", "body": "Le premier vol après l'atelier, vu par deux mécanos. Ce qu'on aimerait que tu regardes avant de partir."},
+{"eyebrow": "PRÉVOL", "title": "Une prévol *complète*, pas une prévol rapide", "body": "Le NTSB a relevé des commandes mal remontées après maintenance que les pilotes n'avaient pas vues à la prévol. Manche et palonnier : débattement complet, et chaque gouverne dans le bon sens."},
+{"eyebrow": "CE QU'ON TE DEMANDE", "title": "Quatre réflexes après une *visite*", "items": [
+{"k": "Gouvernes", "v": "Libres, débattement complet, dans le bon sens"},
+{"k": "Capots et trappes", "v": "Fermés, verrouillés, rien d'oublié dessus"},
+{"k": "En vol", "v": "Bruit, vibration, indication inhabituelle ? Tu le notes"},
+{"k": "Au retour", "v": "Tu le décris au carnet de route : c'est ce qu'on lit en premier"}]},
+{"eyebrow": "À TOI", "title": "Après une visite, ta prévol est :", "choices": ["Plus longue que d'habitude", "Comme d'habitude", "Plus courte, l'avion sort de l'atelier"]}
+]}
