@@ -1568,6 +1568,18 @@
   {
    "date": "2026-12-30",
    "regle": "Appliqué aujourd'hui : mercredi Coulisses (Preuve sans nouveau fait public vérifiable). Sujet « dossier avion à l'atelier » reporté faute de source lisible ; remplacé par « premier vol après une visite », qui reprend la recette des carrousels les mieux placés (gouvernes, carnet de route) avec des sources déjà vérifiées. Toujours rien de programmé avant le 01/01 (quota)."
+  },
+  {
+   "date": "2026-12-31",
+   "regle": "Mesuré au 31/12 sur 30 jours : 14 carrousels (01 au 18/12), portée 6 à 17 (moyenne 12,2), 13 à 41 vues ; carnet de route (16/12) passe à 17 de portée et 37 vues, gouvernes (17/12) à 16 et 32 vues : les deux savoirs concrets pilote-atelier continuent de monter 2 semaines après publication. Toujours 0 enregistrement, 0 partage, 0 commentaire, 0 follow sur les carrousels. Reel du 13/12 inchangé : 113 de portée, 128 vues, 1 enregistrement. Abonnés : 35, 0 gagné, 0 perdu au 31/12."
+  },
+  {
+   "date": "2026-12-31",
+   "regle": "Constat technique : Metricool accepte le 31/12 un post daté du 01/01 (statut Pending), la limite de compte semble comptée par mois de publication. Le stock de décembre (10 visuels prêts) doit être écoulé en janvier avant toute nouvelle création, en commençant par les formats les plus forts (Reel, puis carrousels de savoir concret)."
+  },
+  {
+   "date": "2026-12-31",
+   "regle": "Appliqué aujourd'hui : pas de nouveau carrousel pour le jeudi 31/12 (non publiable, stock déjà de 10 visuels) ; le Reel feux de navigation, format qui porte environ 9 fois plus qu'un carrousel, est programmé en premier, le 01/01 à 10:00."
   }
  ],
  "reels_grand_public_faits": [
