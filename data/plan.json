@@ -1580,6 +1580,18 @@
   {
    "date": "2026-12-31",
    "regle": "Appliqué aujourd'hui : pas de nouveau carrousel pour le jeudi 31/12 (non publiable, stock déjà de 10 visuels) ; le Reel feux de navigation, format qui porte environ 9 fois plus qu'un carrousel, est programmé en premier, le 01/01 à 10:00."
+  },
+  {
+   "date": "2027-01-01",
+   "regle": "Mesuré au 01/01 sur 30 jours : 13 carrousels (02 au 18/12), portée 6 à 17 (moyenne 12,2), 13 à 41 vues ; gouvernes (17/12) passe à 17 de portée et 39 vues, carnet de route (16/12) à 17 et 40 vues, défaut ouvert (18/12) à 12 et 30 vues. Toujours 0 enregistrement, 0 partage, 0 commentaire, 0 follow sur les carrousels. Reel du 13/12 inchangé : 113 de portée, 128 vues, 11 interactions, 1 enregistrement, view rate 3 s 33 %. Abonnés : 35, 0 gagné, 0 perdu."
+  },
+  {
+   "date": "2027-01-01",
+   "regle": "Règle confirmée : les carrousels de savoir concret pilote-atelier (gouvernes, carnet de route : 17 de portée ; atterrissage dur : 16) restent en tête et continuent de gagner des vues 2 semaines après publication ; produit et réglementaire plafonnent à 11-13. Le Reel touche environ 9 fois plus de monde qu'un carrousel."
+  },
+  {
+   "date": "2027-01-01",
+   "regle": "Appliqué aujourd'hui : le créneau du vendredi 10:00 est occupé par le Reel feux de navigation (Metricool id 495563338, programmé le 31/12), donc rien de plus n'est créé. Pour écouler le stock : samedi 02/01 = story quiz carnet de route du 26/12 (format et pilier du samedi, rappel d'un des deux meilleurs carrousels), puis le lundi 04/01 le carrousel échappement et silencieux du 21/12 (savoir concret), avant toute nouvelle création."
   }
  ],
  "reels_grand_public_faits": [
